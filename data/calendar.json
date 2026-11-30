@@ -18958,7 +18958,7 @@
       "indicator_en": "Durable Goods Orders MoM",
       "frequency": "月度",
       "importance": 2,
-      "release_date": "2026-11-25",
+      "release_date": "2026-11-26",
       "release_time": "08:30",
       "timezone": "EST",
       "period": "2026-10",
@@ -18988,7 +18988,7 @@
       "unit": "",
       "forecast": null,
       "previous": null,
-      "status": "released",
+      "status": "pending",
       "notes": "【2026-11-30回填】褐皮书：12辖区中8个轻度至中度增长、4个无明显变化；消费者支出基本持平(汽车销售放缓)；建筑活动下滑；物价整体温和上涨与上期一致。来源：财联社+央视新闻，双源✅"
     },
     {
