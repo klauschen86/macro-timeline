@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-01 09:34:22",
+    "generated_at": "2026-12-01 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
     "total_events": 1097,
     "upcoming_events": 102,
-    "released_events": 607,
-    "pending_events": 388,
+    "released_events": 608,
+    "pending_events": 387,
     "upcoming_with_forecast": 0,
     "historical_events": 995,
     "data_from": "2025-12-15",
@@ -18958,7 +18958,7 @@
       "indicator_en": "Durable Goods Orders MoM",
       "frequency": "月度",
       "importance": 2,
-      "release_date": "2026-11-25",
+      "release_date": "2026-11-26",
       "release_time": "08:30",
       "timezone": "EST",
       "period": "2026-10",
@@ -18988,7 +18988,7 @@
       "unit": "",
       "forecast": null,
       "previous": null,
-      "status": "released",
+      "status": "pending",
       "notes": "【2026-11-30回填】褐皮书：12辖区中8个轻度至中度增长、4个无明显变化；消费者支出基本持平(汽车销售放缓)；建筑活动下滑；物价整体温和上涨与上期一致。来源：财联社+央视新闻，双源✅"
     },
     {
@@ -19047,11 +19047,11 @@
       "source": "Dallas Fed",
       "source_url": "https://www.dallasfed.org/research/survey/tmos",
       "unit": "",
-      "status": "released",
-      "notes": "【2026-12-01回填】11月达拉斯联储得州制造业总体商业活动指数6.8(预期10.5，前值13.4)，大幅不及预期且大幅回落；产出指数4.4(前值15.8)。来源：财联社(经东方财富)+同花顺+新浪+腾讯，4源✅。",
       "actual": "6.8",
       "forecast": "10.5",
-      "previous": "13.4"
+      "previous": "13.4",
+      "status": "released",
+      "notes": "【2026-12-01回填】11月达拉斯联储得州制造业总体商业活动指数6.8(预期10.5，前值13.4)，大幅不及预期且大幅回落；产出指数4.4(前值15.8)。来源：财联社(经东方财富)+同花顺+新浪+腾讯，4源✅。"
     },
     {
       "id": "JP_INDUSTRIAL_20261130",
@@ -20893,7 +20893,8 @@
       "source": "财新/Markit",
       "source_url": "",
       "unit": "",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "US_ISM_MFG_20270201",
@@ -20910,7 +20911,8 @@
       "source": "Institute for Supply Management",
       "source_url": "",
       "unit": "",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     }
   ]
 }
