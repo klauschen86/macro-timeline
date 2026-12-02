@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-01 (fixed)",
+    "generated_at": "2026-12-02 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
     "total_events": 1097,
-    "upcoming_events": 102,
-    "released_events": 608,
+    "upcoming_events": 98,
+    "released_events": 612,
     "pending_events": 387,
-    "upcoming_with_forecast": 0,
-    "historical_events": 995,
+    "upcoming_with_forecast": 4,
+    "historical_events": 999,
     "data_from": "2025-12-15",
     "data_to": "2027-02-01",
     "by_country": {
@@ -19089,8 +19089,11 @@
       "source": "财新/Markit",
       "source_url": "",
       "unit": "",
-      "status": "upcoming",
-      "notes": ""
+      "actual": "51.6",
+      "forecast": "51.4",
+      "previous": "52.0",
+      "status": "released",
+      "notes": "11月财新制造业PMI 51.6（预期51.4/前值52.0，回落0.4仍处扩张区间，连续第8个月>50；与官方49.4走势背离——财新样本中小企出口链更敏感）。来源: tradays+MQL5（S&P Global 双平台一致✅，财新官方稿未检索命中）；发布: 12-01 09:45 BJS。"
     },
     {
       "id": "US_ISM_MFG_20261201",
@@ -19107,8 +19110,11 @@
       "source": "Institute for Supply Management",
       "source_url": "",
       "unit": "",
-      "status": "upcoming",
-      "notes": ""
+      "actual": "55.4",
+      "forecast": "55",
+      "previous": "55.5",
+      "status": "released",
+      "notes": "11月ISM制造业PMI 55.4（预期约55.0/前值55.5，连续扩张且加速）；分项: 新订单56.9、就业54.2（预期52.5）、物价支付70.2（高位回落，10月75.2）、产出54.8、库存51.0。来源: westock CLI + CMEliteGroup共识 双源✅；发布: 12-01 23:00 BJS（冬令时口径）。"
     },
     {
       "id": "EU_CPI_FLASH_20261201",
@@ -19125,8 +19131,11 @@
       "source": "Eurostat",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming",
-      "notes": ""
+      "actual": "3.7",
+      "forecast": "3.8",
+      "previous": "4.0",
+      "status": "released",
+      "notes": "欧元区11月调和CPI初值同比 3.7%（预期3.8/前值4.0，五个月来首次回落，仍远高于ECB 2%目标）；核心CPI 2.4%（低于预期2.6，回到中东冲突爆发前水平）；分项: 能源+18.1%（10月+21.0%）仍是主推手、服务+3.1%、食品烟酒+1.7%、非能源工业品+1.1%。德国11月CPI 2.6%（前值2.8%）。市场预计ECB 12-17 加息25bp（存款利率2.5%→2.75%），2027上半年或再加息。来源: 央视总台/腾讯+新浪/汇通前瞻+investing 3源✅；发布: 12-01 18:00 BJS。"
     },
     {
       "id": "US_DALLAS_FED_SERVICES_20261201",
@@ -19143,8 +19152,10 @@
       "source": "Dallas Fed",
       "source_url": "https://www.dallasfed.org/research/survey/tsos",
       "unit": "",
-      "status": "upcoming",
-      "notes": ""
+      "actual": "-2.1",
+      "previous": "4.0",
+      "status": "released",
+      "notes": "11月达拉斯联储德州服务业商业活动指数 -2.1（前值+4.0 转负，商业环境恶化；收入指数4.5微升（10月4.4）——收入温和增长与情绪减弱并存，服务业展望转负面。来源: 财联社+证券时报/新浪+东方财富 3源✅；发布: 12-01 22:30 BJS。"
     },
     {
       "id": "US_ADP_20261202",
@@ -19161,8 +19172,10 @@
       "source": "ADP",
       "source_url": "https://adpemploymentreport.com/",
       "unit": "万",
+      "forecast": "8.0",
+      "previous": "8.6",
       "status": "upcoming",
-      "notes": ""
+      "notes": "预填: 11月ADP就业 预期+8.0万（Econoday 共识80K区间75-95K + Kalshi 80K + CMElite 7.8-8.0万 3源✅）；前值+8.6万（10月实际，9月亦+9万）。今晚21:15 BJS 发布（冬令时；日历20:15系夏令时旧口径）。前瞻: 12-04(周五) 11月非农（10月+16.5万 → 共识约+8.2~9.0万）+失业率4.1%；FOMC 12-9 决议。"
     },
     {
       "id": "CN_CAIXIN_SERVICES_PMI_20261203",
@@ -19179,8 +19192,10 @@
       "source": "财新/S&P Global",
       "source_url": "",
       "unit": "",
+      "forecast": "52.1",
+      "previous": "50.8",
       "status": "upcoming",
-      "notes": ""
+      "notes": "预填: 11月财新服务业PMI 预期52.1（tradays 单源⚠️）；前值50.8（10月实际，自9月51.6连降、创阶段新低）。明日09:45 BJS 发布，以财新官方稿回填核对。"
     },
     {
       "id": "US_ISM_SERVICES_20261203",
@@ -19197,8 +19212,10 @@
       "source": "Institute for Supply Management",
       "source_url": "",
       "unit": "",
+      "forecast": "54.3",
+      "previous": "54.5",
       "status": "upcoming",
-      "notes": ""
+      "notes": "预填: 11月ISM非制造业PMI 预期54.3（CMEliteGroup 共识区间54.0-54.6 取中值，单源⚠️）；前值54.5（10月实际）。明日22:00/23:00 BJS（冬令时23:00）发布。"
     },
     {
       "id": "US_JOBLESS_CLAIMS_20261203",
@@ -19215,8 +19232,10 @@
       "source": "Department of Labor",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
+      "forecast": "19.1",
+      "previous": "18.9",
       "status": "upcoming",
-      "notes": ""
+      "notes": "预填: 初请失业金（截至11-28当周）预期19.1万（Kalshi 共识19.095万，单源⚠️）；前值18.9万（上期实际，连10周<21万）。明日21:30 BJS 发布。"
     },
     {
       "id": "US_NFP_20261204",

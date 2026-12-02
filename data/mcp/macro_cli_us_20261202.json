@@ -1,0 +1,22 @@
+{
+  "listCode": "macro_us_inflation,macro_us_employment",
+  "source": "westock CLI macro indicator (MCP未暴露, 降级链§8.8) + WebSearch 共识, 2026-12-02",
+  "items": [
+    {
+      "OccurDate": "20261201",
+      "OccurTime": "23:00",
+      "IndicatorName": "美国11月ISM制造业PMI",
+      "ActualValue": "55.4",
+      "ForecastValue": "55",
+      "FormerValue": "55.5"
+    },
+    {
+      "OccurDate": "20261202",
+      "OccurTime": "21:15",
+      "IndicatorName": "美国11月ADP就业人数变动(万)",
+      "ActualValue": "未公布",
+      "ForecastValue": "8.0",
+      "FormerValue": "8.6"
+    }
+  ]
+}
