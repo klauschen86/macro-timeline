@@ -1,0 +1,14 @@
+{
+  "listCode": "macro_pmi",
+  "source": "westock CLI macro indicator (MCP未暴露, 降级链§8.8) + WebSearch 共识, 2026-12-03",
+  "items": [
+    {
+      "OccurDate": "20261203",
+      "OccurTime": "09:45",
+      "IndicatorName": "中国11月财新服务业PMI",
+      "ActualValue": "51.4",
+      "ForecastValue": "50.6",
+      "FormerValue": "50.8"
+    }
+  ]
+}
