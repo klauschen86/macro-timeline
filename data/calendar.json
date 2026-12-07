@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-06 (fixed)",
+    "generated_at": "2026-12-07 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
     "total_events": 1103,
     "upcoming_events": 98,
-    "released_events": 616,
-    "pending_events": 389,
+    "released_events": 618,
+    "pending_events": 387,
     "upcoming_with_forecast": 0,
     "historical_events": 1005,
     "data_from": "2025-12-15",
@@ -19256,8 +19256,11 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "万人",
-      "status": "pending",
-      "notes": ""
+      "actual": "-0.6",
+      "forecast": "9",
+      "previous": "16.5",
+      "status": "released",
+      "notes": "2026-12-07回填: 11月非农-0.6万(减少6000人, 预期+9万, 前值16.5万), 7月以来首度负增长; 9月下修至+0.3万/10月下修至+14.4万, 两月合计下修7.8万; 私营+0.6万/政府部门-1.2万; 时薪年率3.0%; westock CLI+新华财经/上证报/中新社/央视/腾讯 5源✅; FedWatch 12月加息25bp概率~97%, 2027年加息预期降温"
     },
     {
       "id": "US_UNEMPLOYMENT_20261204",
@@ -19274,8 +19277,11 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "status": "pending",
-      "notes": ""
+      "actual": "4.0",
+      "forecast": "4.1",
+      "previous": "4.1",
+      "status": "released",
+      "notes": "2026-12-07回填: 11月失业率4.0%(预期4.1/前值4.1), 回落0.1pct; westock CLI+新华财经/上证报/中新社/央视多源✅; U6 7.5%, 参与率61.8%(前值61.9)"
     },
     {
       "id": "CN_FX_RESERVES_20261207",
