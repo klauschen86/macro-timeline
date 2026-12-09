@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at": "2026-12-08 (fixed)",
+    "generated_at": "2026-12-09 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
-    "total_events": 1106,
-    "upcoming_events": 98,
-    "released_events": 618,
-    "pending_events": 390,
-    "upcoming_with_forecast": 0,
+    "total_events": 1108,
+    "upcoming_events": 100,
+    "released_events": 623,
+    "pending_events": 387,
+    "upcoming_with_forecast": 2,
     "historical_events": 1008,
     "data_from": "2025-12-15",
-    "data_to": "2027-02-08",
+    "data_to": "2027-02-09",
     "by_country": {
-      "中国": 318,
+      "中国": 320,
       "英国": 105,
       "美国": 433,
       "日本": 92,
@@ -19298,9 +19298,11 @@
       "source": "中国人民银行",
       "source_url": "",
       "unit": "亿美元",
-      "previous": 34051.78,
-      "status": "pending",
-      "notes": ""
+      "actual": "33841",
+      "forecast": "33900",
+      "previous": "34051.78",
+      "status": "released",
+      "notes": "2026-12-09回填: 11月末外汇储备33841亿美元, 较10月末-210亿/-0.62%, 不及金十预期33900; 主因汇率折算负估值效应(美元指数11月+2.4%至104.4, 非美货币普跌)+全球股债价格波动; 继续稳定在3.3万亿美元以上; 外汇局12-07发布; 新华财经/中国经济网/证券时报多源✅"
     },
     {
       "id": "CN_GOLD_RESERVES_20261207",
@@ -19317,9 +19319,10 @@
       "source": "中国人民银行",
       "source_url": "",
       "unit": "万盎司",
-      "previous": 7830,
-      "status": "pending",
-      "notes": ""
+      "actual": "7894",
+      "previous": "7830",
+      "status": "released",
+      "notes": "2026-12-09回填: 11月末黄金储备7894万盎司(约2455吨), 环比+64万盎司(约19.9吨), 央行连续第25个月增持黄金; 2026年购金阶梯式抬升, 10月83万盎司创年内新高; 央行12-07发布; 新华财经/中国经济网/证券时报多源✅"
     },
     {
       "id": "EU_RETAIL_20261207",
@@ -19336,8 +19339,11 @@
       "source": "Eurostat",
       "source_url": "",
       "unit": "%",
-      "status": "pending",
-      "notes": ""
+      "actual": "0.1",
+      "forecast": "0.4",
+      "previous": "0.2",
+      "status": "released",
+      "notes": "2026-12-09回填: 10月欧元区零售销售同比+0.1%(预期0.4/前值由0.4下修至0.2, 不及预期); 环比+0.4%扭转9月下降态势(非食品+0.7%/食品+0.1%/汽车燃料-1.2%); 欧盟统计局发布; 财联社快讯(12-04)+新华财经详报(12-07)多源✅"
     },
     {
       "id": "CN_CPI_20261209",
@@ -19354,9 +19360,11 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
-      "previous": 0.7,
-      "status": "upcoming",
-      "notes": ""
+      "actual": "0.6",
+      "forecast": "0.6",
+      "previous": "0.7",
+      "status": "released",
+      "notes": "2026-12-09回填: 11月CPI同比+0.6%(预期0.6/前值0.7, 符合预期), 环比-0.2%; 食品-3.7%/非食品+1.6%; 城市+0.7%/农村+0.6%; 1-11月平均+0.9%; 鲜菜-23.6%/猪肉-9.0%; 交通通信+6.1%; 国家统计局官网primary+央视/财联社/证券时报/每经多源✅; westock CLI cpi_ppi未更新至11月, MCP工具不在索引(妙想/tdx不可用)→以官方+官媒多源替代双源验证"
     },
     {
       "id": "CN_PPI_20261209",
@@ -19373,9 +19381,11 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
-      "previous": 5.7,
-      "status": "upcoming",
-      "notes": ""
+      "actual": "5.3",
+      "forecast": "5.2",
+      "previous": "5.7",
+      "status": "released",
+      "notes": "2026-12-09回填: 11月PPI同比+5.3%(预期5.2/前值5.7, 涨幅回落0.4pct, 高于预期), 环比-0.3%; 购进价格同比+8.4%; 生产资料+6.8%(采掘+22.8%/原材料+11.6%), 生活资料-0.4%; 煤炭开采+29.9%/油气开采+29.8%涨幅回落, 石油加工+32.0%/化学原料+17.5%涨幅扩大; 国家统计局官网primary+央视/中新经纬多源✅"
     },
     {
       "id": "CN_TRADE_20261210",
@@ -21100,6 +21110,42 @@
       "timezone": "CET",
       "period": "2027-01",
       "source": "Eurostat",
+      "source_url": "",
+      "unit": "%",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "CN_CPI_20270209",
+      "country": "CN",
+      "country_name": "中国",
+      "indicator": "CPI 居民消费价格指数（同比）",
+      "indicator_en": "CPI YoY",
+      "frequency": "月度",
+      "importance": 3,
+      "release_date": "2027-02-09",
+      "release_time": "09:30",
+      "timezone": "BJS",
+      "period": "2027-01",
+      "source": "国家统计局",
+      "source_url": "",
+      "unit": "%",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "CN_PPI_20270209",
+      "country": "CN",
+      "country_name": "中国",
+      "indicator": "PPI 工业生产者出厂价格指数（同比）",
+      "indicator_en": "PPI YoY",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-09",
+      "release_time": "09:30",
+      "timezone": "BJS",
+      "period": "2027-01",
+      "source": "国家统计局",
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
