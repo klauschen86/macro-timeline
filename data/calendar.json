@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-09 (fixed)",
+    "generated_at": "2026-12-10 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
-    "total_events": 1108,
+    "total_events": 1110,
     "upcoming_events": 100,
-    "released_events": 623,
+    "released_events": 625,
     "pending_events": 387,
-    "upcoming_with_forecast": 2,
-    "historical_events": 1008,
+    "upcoming_with_forecast": 1,
+    "historical_events": 1010,
     "data_from": "2025-12-15",
-    "data_to": "2027-02-09",
+    "data_to": "2027-02-10",
     "by_country": {
-      "中国": 320,
+      "中国": 321,
       "英国": 105,
-      "美国": 433,
+      "美国": 434,
       "日本": 92,
       "欧元区": 147,
       "澳大利亚": 1,
@@ -19402,8 +19402,10 @@
       "source": "海关总署",
       "source_url": "",
       "unit": "亿美元",
-      "status": "upcoming",
-      "notes": ""
+      "actual": "1175.4",
+      "previous": "1052.8",
+      "status": "released",
+      "notes": "2026-12-10回填: 11月贸易顺差1175.4亿美元(11月共识预期未成形, 未录forecast); 出口4297.3亿+30.2%(前值35.2%回落5.0pct, 上年同期基数抬高, 连续3个月30%+高位)/进口3121.9亿+41.8%(前值41.6%加快0.2pct, 原油进口额+74.7%拉动8.3pct)/进出口7419.1亿+34.9%; 人民币计: 顺差7910.3亿元/出口2.89万亿+23.4%/进口2.1万亿+34.3%/进出口4.99万亿+27.8%; 前11月: 进出口7.26万亿美元+26.2%(人民币49.8万亿+20.8%)/顺差1.16万亿美元; 结构: 集成电路出口+122.1%(数量仅+2.3%, 价格驱动)/汽车出口额+52.0%/对美+40.2%/对欧盟+24.6%; ⚠️实际发布12-08(海关总署), 本事件rd=12-10系模式日期, 按惯例只回填不改rd; 海关总署官网primary+界面新闻/腾讯新闻/新华社多源✅"
     },
     {
       "id": "US_EXISTING_HOME_20261210",
@@ -19438,8 +19440,11 @@
       "source": "Federal Reserve",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "unit": "%",
-      "status": "upcoming",
-      "notes": ""
+      "actual": "4.25",
+      "forecast": "4.25",
+      "previous": "4.0",
+      "status": "released",
+      "notes": "2026-12-10回填: FOMC会议12/8-9, 决议12/9 14:00 ET=12/10 03:00 BJS; 12:0全票加息25bp至4.00%-4.25%(年内第二次加息, 符合预期, 决议前FedWatch加息概率95%/50bp仅5%); 点阵图: 2026年底中值4.1%, 2027年底中值4.6%(较9月预测4.1%上调, 17位官员预计2027加息两次或三次, 2028年才重启降息); 声明: 经济强劲扩张/通胀仍处高位, 加息推动通胀及时回归2%; 决议后美股跳水后收复(道指-3.63点/纳指+0.16%), 美元指数短线拉升50点, 10Y美债最低4.92%后反弹4.96%, 现货黄金+2.03%报3835美元; 特朗普再度施压呼吁降息, 沃什: 美联储不特别关注股市涨跌/抗通胀最重要; 美联储官网Implementation Note primary+央视/证券时报/中新经纬/每经多源✅"
     },
     {
       "id": "US_JOBLESS_CLAIMS_20261210",
@@ -21148,6 +21153,42 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "CN_TRADE_20270210",
+      "country": "CN",
+      "country_name": "中国",
+      "indicator": "进出口贸易数据",
+      "indicator_en": "Trade Balance",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-10",
+      "release_time": "11:00",
+      "timezone": "BJS",
+      "period": "2027-01",
+      "source": "海关总署",
+      "source_url": "",
+      "unit": "亿美元",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "US_EXISTING_HOME_20270210",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "成屋销售（年化）",
+      "indicator_en": "Existing Home Sales",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-10",
+      "release_time": "10:00",
+      "timezone": "EST",
+      "period": "2027-01",
+      "source": "National Association of Realtors",
+      "source_url": "",
+      "unit": "万套",
       "status": "upcoming",
       "notes": ""
     }
