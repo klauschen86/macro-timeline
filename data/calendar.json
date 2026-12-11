@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-10 (fixed)",
+    "generated_at": "2026-12-11 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
-    "total_events": 1110,
-    "upcoming_events": 100,
-    "released_events": 625,
+    "total_events": 1111,
+    "upcoming_events": 95,
+    "released_events": 629,
     "pending_events": 387,
-    "upcoming_with_forecast": 1,
-    "historical_events": 1010,
+    "upcoming_with_forecast": 0,
+    "historical_events": 1016,
     "data_from": "2025-12-15",
-    "data_to": "2027-02-10",
+    "data_to": "2027-02-11",
     "by_country": {
       "中国": 321,
       "英国": 105,
-      "美国": 434,
+      "美国": 435,
       "日本": 92,
       "欧元区": 147,
       "澳大利亚": 1,
@@ -19422,8 +19422,11 @@
       "source": "National Association of Realtors",
       "source_url": "",
       "unit": "万套",
-      "status": "upcoming",
-      "notes": ""
+      "actual": 349,
+      "forecast": 360,
+      "previous": 375,
+      "status": "released",
+      "notes": "2026-12-11回填: 11月成屋销售年化349万套(预期360, miss; 前值10月375), 环比-6.2%/同比-14.7%, 2010年7月以来最低(16年低点), 四大区域环同比全线双降。中位价40.94万美元(-0.1% YoY, 连续2个月同比下降); 库存150万套(环比-3.2%/同比+4.2%)=5.2个月供应; 首购占比31%。推手: 30Y房贷利率10月中旬7.4%(2023-11来最高)+负担能力恶化+业主锁定低利率惜售。⚠️NAR实际12-09发布(新浪/中新社), rd=12-10系模式日期, 按惯例只回填不改rd。来源: 中新社(腾讯转载)+新浪看点(NAR)+香港经济日报 3源✅"
     },
     {
       "id": "US_FOMC_2026-12-10",
@@ -19461,8 +19464,11 @@
       "source": "Department of Labor",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "status": "upcoming",
-      "notes": ""
+      "status": "released",
+      "notes": "2026-12-11回填: 初请失业金(12-05当周)19.3万(预期19.1/前值18.1, +1.2万); 四周均值19.18万; 续请(11-29当周)166.1万(预期171.5/前值173, 明显回落)。低雇佣低裁员格局延续。westock CLI+朝鲜日报引劳工部(19.3万/+1.2万) 双源✅",
+      "actual": 19.3,
+      "forecast": 19.1,
+      "previous": 18.1
     },
     {
       "id": "US_CPI_20261210",
@@ -19479,8 +19485,11 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming",
-      "notes": "BLS官方日历✅(2026-10-06核实): 11月CPI 2026-12-10、11月PPI 2026-12-15 08:30 ET发布；prev=10月值（11/10、11/13发布后回填） [_fix_20261006c]"
+      "status": "released",
+      "notes": "2026-12-11回填: 11月CPI同比+3.7%(预期3.7, 符合预期); 季调环比-0.1%(预期-0.1/前值+0.4), 6月以来首次环比转负, 汽油-8.6%主导, 食品+0.5%/住房+0.4%仍具粘性。⚠️前值口径: 10月官方同比因2025-10政府停摆缺基期未发布(美银插值估算≈3.8), 媒体称同比与10月持平。背景: FOMC 12-9加息25bp至4.00-4.25%(年内第二次)后发布, 通胀仍高印证鹰派; FedWatch 1月加息概率76%→80%; 数据公布当日道指/纳指跌超3%, 美元指数105.70上方创2025-03来新高, 现货黄金跌近4%。来源: 中国财富网(新华社系)+网易/朝鲜日报引劳工部+Reuters 多源✅(westock CLI采集时点未公布)",
+      "actual": 3.7,
+      "forecast": 3.7,
+      "previous": null
     },
     {
       "id": "US_CORE_CPI_20261210",
@@ -19497,8 +19506,11 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming",
-      "notes": "BLS官方日历✅(2026-10-06核实): 11月CPI 2026-12-10、11月PPI 2026-12-15 08:30 ET发布；prev=10月值（11/10、11/13发布后回填） [_fix_20261006c]"
+      "status": "released",
+      "notes": "2026-12-11回填: 11月核心CPI同比+2.9%(预期2.9, 创2026年5月以来新高); 核心环比+0.2%(预期0.2/前值0.3, 7月以来新低)。⚠️前值口径: 10月官方核心同比因2025-10停摆缺基期未发布(美银估算≈2.7, 非官方)。来源: 中国财富网+网易/朝鲜日报引劳工部+Reuters 多源✅",
+      "actual": 2.9,
+      "forecast": 2.9,
+      "previous": null
     },
     {
       "id": "CN_M2_20261214",
@@ -21189,6 +21201,24 @@
       "source": "National Association of Realtors",
       "source_url": "",
       "unit": "万套",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "US_JOBLESS_CLAIMS_20270211",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "初请失业金人数",
+      "indicator_en": "Initial Jobless Claims",
+      "frequency": "周度",
+      "importance": 2,
+      "release_date": "2027-02-11",
+      "release_time": "08:30",
+      "timezone": "EST",
+      "period": "2027-02-04",
+      "source": "Department of Labor",
+      "source_url": "https://www.dol.gov/",
+      "unit": "万人",
       "status": "upcoming",
       "notes": ""
     }
