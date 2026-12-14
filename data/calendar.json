@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-13 (fixed)",
+    "generated_at": "2026-12-14 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
     "total_events": 1116,
-    "upcoming_events": 100,
-    "released_events": 629,
+    "upcoming_events": 99,
+    "released_events": 633,
     "pending_events": 387,
-    "upcoming_with_forecast": 0,
-    "historical_events": 1016,
+    "upcoming_with_forecast": 2,
+    "historical_events": 1017,
     "data_from": "2025-12-15",
     "data_to": "2027-02-12",
     "by_country": {
@@ -19513,6 +19513,27 @@
       "previous": null
     },
     {
+      "id": "UK_GDP_20261211",
+      "country": "UK",
+      "country_name": "英国",
+      "indicator": "GDP 环比",
+      "indicator_en": "GDP MoM",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2026-12-11",
+      "release_time": "07:00",
+      "timezone": "BST",
+      "period": "2026-10",
+      "source": "Office for National Statistics",
+      "source_url": "",
+      "unit": "%",
+      "actual": 0.0,
+      "forecast": 0.1,
+      "previous": 0.2,
+      "status": "released",
+      "notes": "【2026-12-14回填·日期根治】ONS 12-11（周五）发布10月GDP环比0.0%（预期0.1不及、9月+0.2%；bizbritain引ONS\"11 December\"+同花顺\"上周五\"+prometheus 3源✅），原模式日期12-14偏早已改名+DATE_OVERRIDES根治。分项：服务业-0.1%/生产+0.3%/建筑+0.7%；汽车销售及维修-4.6%最大拖累；3个月滚动+0.6%连续第10次三个月扩张。BoE 12-17议息加息25bp至4.25%预期升温（路透60位经济学家34位预计加息）"
+    },
+    {
       "id": "CN_M2_20261214",
       "country": "CN",
       "country_name": "中国",
@@ -19527,8 +19548,10 @@
       "source": "中国人民银行",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming",
-      "notes": ""
+      "actual": 7.1,
+      "previous": 7.1,
+      "status": "released",
+      "notes": "【2026-12-14回填】央行12-14发布11月金融统计：M2同比+7.1%（10月7.1%持平），11月末M2余额361.04万亿元；M1 +4.2%（10月4.4%回落0.2pct）、M0 +10.1%。westock CLI库仅更新至10月、妙想/tdx MCP未暴露，以央行官方报告（新华财经cnfin/中新网/中国网/金融时报腾讯 4渠道转述一致）多源替代双源✅"
     },
     {
       "id": "CN_SOCIAL_FINANCING_20261214",
@@ -19545,8 +19568,10 @@
       "source": "中国人民银行",
       "source_url": "",
       "unit": "亿元",
-      "status": "upcoming",
-      "notes": ""
+      "actual": 16000,
+      "previous": 11429,
+      "status": "released",
+      "notes": "【2026-12-14回填】11月单月新增社融1.6万亿元（16000亿，10月11429亿环比回升）；前11个月社融增量累计30.21万亿（同比少3.18万亿）；11月末社融存量470.67万亿元、同比+7.0%（10月+7.2%回落0.2pct）；直接融资占比54.42%超信贷。来源：央行官方报告4渠道✅"
     },
     {
       "id": "CN_NEW_LOANS_20261214",
@@ -19563,8 +19588,10 @@
       "source": "中国人民银行",
       "source_url": "",
       "unit": "亿元",
-      "status": "upcoming",
-      "notes": ""
+      "actual": 2200,
+      "previous": -1000,
+      "status": "released",
+      "notes": "【2026-12-14回填】11月新增人民币贷款约+2200亿（前11月累计11.64万亿−前10月11.42万亿；贷款余额283.33→283.55万亿咬合✅），10月-1000亿后转正；贷款余额同比+4.6%（10月4.7%）。来源：央行官方报告4渠道✅"
     },
     {
       "id": "US_CPI_20261214",
@@ -19582,7 +19609,7 @@
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-14标注】模式幽灵事件：美11月CPI已于12-10发布（US_CPI_20261210 同比+3.7%），本事件不采数"
     },
     {
       "id": "US_CORE_CPI_20261214",
@@ -19600,7 +19627,7 @@
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-14标注】模式幽灵事件：美11月核心CPI已于12-10发布（同比+2.9%，2026年5月来新高），本事件不采数"
     },
     {
       "id": "US_PPI_20261214",
@@ -19618,25 +19645,7 @@
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
-      "notes": ""
-    },
-    {
-      "id": "UK_GDP_20261214",
-      "country": "UK",
-      "country_name": "英国",
-      "indicator": "GDP 环比",
-      "indicator_en": "GDP MoM",
-      "frequency": "月度",
-      "importance": 2,
-      "release_date": "2026-12-14",
-      "release_time": "07:00",
-      "timezone": "BST",
-      "period": "2026-10",
-      "source": "Office for National Statistics",
-      "source_url": "",
-      "unit": "%",
-      "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-14标注】重复事件：美11月PPI以US_PPI_20261215（BLS官方12-15 08:30 ET=21:30 BJS）为准，本事件不采数"
     },
     {
       "id": "CN_INDUSTRIAL_20261215",
@@ -19653,8 +19662,10 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "forecast": 5.0,
+      "previous": 4.8,
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-14预填】fc=5.0%（一财首席调研均值，苏剑5.2/长江约5.0分歧标注）；previous=10月值4.8%。11月经济数据12-15 10:00国新办发布会发布（westock日历✅），发布后回填"
     },
     {
       "id": "CN_RETAIL_20261215",
@@ -19671,8 +19682,10 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "forecast": 1.0,
+      "previous": 0.4,
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-14预填】fc=1.0%（一财首席调研均值，长江0.8分歧标注）；previous=10月值0.4%；秋假+双十一或带动消费边际回暖"
     },
     {
       "id": "CN_FAI_20261215",
@@ -19689,8 +19702,9 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "previous": -8.1,
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-14预填】previous=10月累计同比-8.1%（10月当月口径长江预计降幅收窄至9%左右、一财\"降幅或继续扩大\"分歧，累计口径无共识fc留空）"
     },
     {
       "id": "CN_UNEMPLOYMENT_20261215",
@@ -19707,8 +19721,9 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "previous": 5.1,
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-14预填】previous=10月值5.1%"
     },
     {
       "id": "US_PPI_20261215",
@@ -19726,7 +19741,8 @@
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
-      "notes": "BLS官方日历✅(2026-10-06核实): 11月CPI 2026-12-10、11月PPI 2026-12-15 08:30 ET发布；prev=10月值（11/10、11/13发布后回填） [_fix_20261006c]"
+      "notes": "BLS官方日历✅(2026-10-06核实): 11月CPI 2026-12-10、11月PPI 2026-12-15 08:30 ET发布；prev=10月值（11/10、11/13发布后回填） [_fix_20261006c]；【2026-12-14预填】previous=10月值0.3%（US_PPI_20261113）；BLS官方12-15 08:30 ET=21:30 BJS发布",
+      "previous": 0.3
     },
     {
       "id": "US_RETAIL_20261216",
