@@ -20539,9 +20539,9 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "previous": 4.6,
       "status": "upcoming",
-      "notes": "；【2026-12-15 prev链预填】prev=11月actual 4.6。",
-      "previous": 4.6
+      "notes": "；【2026-12-15 prev链预填】prev=11月actual 4.6。"
     },
     {
       "id": "CN_RETAIL_20270115",
@@ -20558,9 +20558,9 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "previous": 0.5,
       "status": "upcoming",
-      "notes": "；【2026-12-15 prev链预填】prev=11月actual 0.5。",
-      "previous": 0.5
+      "notes": "；【2026-12-15 prev链预填】prev=11月actual 0.5。"
     },
     {
       "id": "CN_FAI_20270115",
@@ -20577,9 +20577,9 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "previous": -8.9,
       "status": "upcoming",
-      "notes": "；【2026-12-15 prev链预填】prev=11月actual -8.9。",
-      "previous": -8.9
+      "notes": "；【2026-12-15 prev链预填】prev=11月actual -8.9。"
     },
     {
       "id": "CN_UNEMPLOYMENT_20270115",
@@ -20596,9 +20596,9 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "previous": 5.1,
       "status": "upcoming",
-      "notes": "；【2026-12-15 prev链预填】prev=11月actual 5.1。",
-      "previous": 5.1
+      "notes": "；【2026-12-15 prev链预填】prev=11月actual 5.1。"
     },
     {
       "id": "CN_GDP_20270118",
@@ -21353,7 +21353,8 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "CN_RETAIL_20270215",
@@ -21370,7 +21371,8 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "CN_FAI_20270215",
@@ -21387,7 +21389,8 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "CN_UNEMPLOYMENT_20270215",
@@ -21404,7 +21407,8 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "US_PPI_20270215",
@@ -21421,7 +21425,8 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "UK_GDP_20270215",
@@ -21438,7 +21443,8 @@
       "source": "Office for National Statistics",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     }
   ]
 }
