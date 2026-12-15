@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-14 (fixed)",
+    "generated_at": "2026-12-15 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
-    "total_events": 1116,
+    "total_events": 1122,
     "upcoming_events": 99,
-    "released_events": 633,
-    "pending_events": 387,
-    "upcoming_with_forecast": 2,
-    "historical_events": 1017,
+    "released_events": 637,
+    "pending_events": 390,
+    "upcoming_with_forecast": 4,
+    "historical_events": 1023,
     "data_from": "2025-12-15",
-    "data_to": "2027-02-12",
+    "data_to": "2027-02-15",
     "by_country": {
-      "中国": 324,
-      "英国": 105,
-      "美国": 437,
+      "中国": 328,
+      "英国": 106,
+      "美国": 438,
       "日本": 92,
       "欧元区": 147,
       "澳大利亚": 1,
@@ -19608,7 +19608,7 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming",
+      "status": "pending",
       "notes": "【2026-12-14标注】模式幽灵事件：美11月CPI已于12-10发布（US_CPI_20261210 同比+3.7%），本事件不采数"
     },
     {
@@ -19626,7 +19626,7 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming",
+      "status": "pending",
       "notes": "【2026-12-14标注】模式幽灵事件：美11月核心CPI已于12-10发布（同比+2.9%，2026年5月来新高），本事件不采数"
     },
     {
@@ -19644,7 +19644,7 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming",
+      "status": "pending",
       "notes": "【2026-12-14标注】重复事件：美11月PPI以US_PPI_20261215（BLS官方12-15 08:30 ET=21:30 BJS）为准，本事件不采数"
     },
     {
@@ -19662,10 +19662,11 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "actual": 4.6,
       "forecast": 5.0,
       "previous": 4.8,
-      "status": "upcoming",
-      "notes": "【2026-12-14预填】fc=5.0%（一财首席调研均值，苏剑5.2/长江约5.0分歧标注）；previous=10月值4.8%。11月经济数据12-15 10:00国新办发布会发布（westock日历✅），发布后回填"
+      "status": "released",
+      "notes": "【2026-12-14预填】fc=5.0%（一财首席调研均值，苏剑5.2/长江约5.0分歧标注）；previous=10月值4.8%。11月经济数据12-15 10:00国新办发布会发布（westock日历✅），发布后回填；【2026-12-15回填✅】11月规上工业增加值同比+4.6%(预期5.0不及⚠️,较10月4.8%回落0.2pct); 环比+0.31%; 1-11月累计+5.2%; 制造业4.8%/采矿0.3%/电热气水7.3%; 装备制造+10.2%/高技术+18.3%; 出口交货值+18.6%外需拉动; 私营企业2.5%偏弱。来源: 统计局官方附表+央广网+我的钢铁网+新华社/腾讯 4源✅(官方一手锚定,超双源标准)。"
     },
     {
       "id": "CN_RETAIL_20261215",
@@ -19682,10 +19683,11 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "actual": 0.5,
       "forecast": 1.0,
       "previous": 0.4,
-      "status": "upcoming",
-      "notes": "【2026-12-14预填】fc=1.0%（一财首席调研均值，长江0.8分歧标注）；previous=10月值0.4%；秋假+双十一或带动消费边际回暖"
+      "status": "released",
+      "notes": "【2026-12-14预填】fc=1.0%（一财首席调研均值，长江0.8分歧标注）；previous=10月值0.4%；秋假+双十一或带动消费边际回暖；【2026-12-15回填✅】11月社零同比+0.5%(预期1.0不及⚠️,较10月0.4%微升; 总额44096亿); 除汽车外+2.8%,汽车类-20.5%大拖累(中汽协11月产销同比-10.2%/-9.9%); 餐饮+0.8%; 限额以上-4.4%; 1-11月累计+1.0%; 服务零售额+4.9%(新华社另口径\"商品和服务零售总额+2.5%\")。来源同工业增加值4源✅。"
     },
     {
       "id": "CN_FAI_20261215",
@@ -19702,9 +19704,11 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "actual": -8.9,
+      "forecast": -8.2,
       "previous": -8.1,
-      "status": "upcoming",
-      "notes": "【2026-12-14预填】previous=10月累计同比-8.1%（10月当月口径长江预计降幅收窄至9%左右、一财\"降幅或继续扩大\"分歧，累计口径无共识fc留空）"
+      "status": "released",
+      "notes": "【2026-12-14预填】previous=10月累计同比-8.1%（10月当月口径长江预计降幅收窄至9%左右、一财\"降幅或继续扩大\"分歧，累计口径无共识fc留空）；【2026-12-15预填】固投共识: 一财首席调研均值 -8.2%(10月 -8.1%,降幅略扩); 华泰 -8.3/招商\"三驾马车同步走弱\"分歧标注; 中国财经报+东方财富财富号 2源✅。；【2026-12-15回填✅】1-11月固投累计同比-8.9%(预期-8.2不及⚠️,较1-10月-8.1%降幅扩大0.8pct; 总额39.51万亿); 二产-4.4%/三产-11.7%/一产-7.8%; 房地产开发投资-22.1%(销售额-14.7%/新开工-24.8%/到位资金-22.5%); 华泰预期-8.3,实际更弱。来源同上4源✅。"
     },
     {
       "id": "CN_UNEMPLOYMENT_20261215",
@@ -19721,9 +19725,10 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "%",
+      "actual": 5.1,
       "previous": 5.1,
-      "status": "upcoming",
-      "notes": "【2026-12-14预填】previous=10月值5.1%"
+      "status": "released",
+      "notes": "【2026-12-14预填】previous=10月值5.1%；【2026-12-15回填✅】11月城镇调查失业率5.1%(与10月持平); 1-11月平均5.2%; 31个大城市5.0%(较上月降0.1pct)。来源同上4源✅。"
     },
     {
       "id": "US_PPI_20261215",
@@ -19741,8 +19746,9 @@
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
-      "notes": "BLS官方日历✅(2026-10-06核实): 11月CPI 2026-12-10、11月PPI 2026-12-15 08:30 ET发布；prev=10月值（11/10、11/13发布后回填） [_fix_20261006c]；【2026-12-14预填】previous=10月值0.3%（US_PPI_20261113）；BLS官方12-15 08:30 ET=21:30 BJS发布",
-      "previous": 0.3
+      "notes": "BLS官方日历✅(2026-10-06核实): 11月CPI 2026-12-10、11月PPI 2026-12-15 08:30 ET发布；prev=10月值（11/10、11/13发布后回填） [_fix_20261006c]；【2026-12-14预填】previous=10月值0.3%（US_PPI_20261113）；BLS官方12-15 08:30 ET=21:30 BJS发布；【2026-12-15预填】11月PPI共识(今晚21:30 BJS): 环比-0.2%(10月+0.3%,油价回落主导)/同比5.8%(前值6.5%)/核心环比+0.2%/核心同比5.0%持平; 中国基金报+富途+东财外汇 3源一致✅; 注:本系列 actual/forecast 字段沿既有惯例存环比,同比记录于 notes(遗留口径问题)。",
+      "previous": 0.3,
+      "forecast": -0.2
     },
     {
       "id": "US_RETAIL_20261216",
@@ -20534,7 +20540,8 @@
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
-      "notes": ""
+      "notes": "；【2026-12-15 prev链预填】prev=11月actual 4.6。",
+      "previous": 4.6
     },
     {
       "id": "CN_RETAIL_20270115",
@@ -20552,7 +20559,8 @@
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
-      "notes": ""
+      "notes": "；【2026-12-15 prev链预填】prev=11月actual 0.5。",
+      "previous": 0.5
     },
     {
       "id": "CN_FAI_20270115",
@@ -20570,7 +20578,8 @@
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
-      "notes": ""
+      "notes": "；【2026-12-15 prev链预填】prev=11月actual -8.9。",
+      "previous": -8.9
     },
     {
       "id": "CN_UNEMPLOYMENT_20270115",
@@ -20588,7 +20597,8 @@
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
-      "notes": ""
+      "notes": "；【2026-12-15 prev链预填】prev=11月actual 5.1。",
+      "previous": 5.1
     },
     {
       "id": "CN_GDP_20270118",
@@ -21327,6 +21337,108 @@
       "unit": "%",
       "status": "upcoming",
       "notes": ""
+    },
+    {
+      "id": "CN_INDUSTRIAL_20270215",
+      "country": "CN",
+      "country_name": "中国",
+      "indicator": "规模以上工业增加值（同比）",
+      "indicator_en": "Industrial Production YoY",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-15",
+      "release_time": "10:00",
+      "timezone": "BJS",
+      "period": "2027-01",
+      "source": "国家统计局",
+      "source_url": "",
+      "unit": "%",
+      "status": "upcoming"
+    },
+    {
+      "id": "CN_RETAIL_20270215",
+      "country": "CN",
+      "country_name": "中国",
+      "indicator": "社会消费品零售总额（同比）",
+      "indicator_en": "Retail Sales YoY",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-15",
+      "release_time": "10:00",
+      "timezone": "BJS",
+      "period": "2027-01",
+      "source": "国家统计局",
+      "source_url": "",
+      "unit": "%",
+      "status": "upcoming"
+    },
+    {
+      "id": "CN_FAI_20270215",
+      "country": "CN",
+      "country_name": "中国",
+      "indicator": "固定资产投资（累计同比）",
+      "indicator_en": "Fixed Asset Investment YTD YoY",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-15",
+      "release_time": "10:00",
+      "timezone": "BJS",
+      "period": "2027-01",
+      "source": "国家统计局",
+      "source_url": "",
+      "unit": "%",
+      "status": "upcoming"
+    },
+    {
+      "id": "CN_UNEMPLOYMENT_20270215",
+      "country": "CN",
+      "country_name": "中国",
+      "indicator": "城镇调查失业率",
+      "indicator_en": "Surveyed Unemployment Rate",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-15",
+      "release_time": "10:00",
+      "timezone": "BJS",
+      "period": "2027-01",
+      "source": "国家统计局",
+      "source_url": "",
+      "unit": "%",
+      "status": "upcoming"
+    },
+    {
+      "id": "US_PPI_20270215",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "PPI 生产者物价指数（同比）",
+      "indicator_en": "PPI YoY",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-15",
+      "release_time": "08:30",
+      "timezone": "EST",
+      "period": "2027-01",
+      "source": "Bureau of Labor Statistics",
+      "source_url": "",
+      "unit": "%",
+      "status": "upcoming"
+    },
+    {
+      "id": "UK_GDP_20270215",
+      "country": "UK",
+      "country_name": "英国",
+      "indicator": "GDP 环比",
+      "indicator_en": "GDP MoM",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-15",
+      "release_time": "07:00",
+      "timezone": "BST",
+      "period": "2026-12",
+      "source": "Office for National Statistics",
+      "source_url": "",
+      "unit": "%",
+      "status": "upcoming"
     }
   ]
 }
