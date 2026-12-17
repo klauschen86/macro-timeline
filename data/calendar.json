@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-16 (fixed)",
+    "generated_at": "2026-12-17 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
-    "total_events": 1123,
-    "upcoming_events": 95,
-    "released_events": 638,
+    "total_events": 1126,
+    "upcoming_events": 94,
+    "released_events": 642,
     "pending_events": 390,
     "upcoming_with_forecast": 1,
-    "historical_events": 1028,
+    "historical_events": 1032,
     "data_from": "2025-12-15",
-    "data_to": "2027-02-16",
+    "data_to": "2027-02-17",
     "by_country": {
       "中国": 328,
-      "英国": 106,
-      "美国": 439,
+      "英国": 107,
+      "美国": 441,
       "日本": 92,
       "欧元区": 147,
       "澳大利亚": 1,
@@ -18125,7 +18125,7 @@
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "unit": "%",
       "status": "pending",
-      "notes": ""
+      "notes": "【2026-12-17幽灵标注·遗留清偿】11月无FOMC会议：10月会议10/27-28（纪要US_FOMC_MINUTES_20261118）、12月会议12/8-9（US_FOMC_2026-12-10）；本事件系模式幽灵，不采数 [_fix_20261217]"
     },
     {
       "id": "US_NFP_20261106",
@@ -18639,14 +18639,14 @@
       "notes": "【日期纠正】美10月零售销售11-17(周二)08:30 ET/21:30 BJS发布(21经济网一周前瞻+财联社下周大事提醒双源✅;原11-16系模式日期偏差,DATE_OVERRIDES 待加)。共识:环比0.0%持平(中金在线,明显弱于9月),除汽车+0.4%,前值0.8%(9月)。参考(口径不同):NRF 10月零售额5617亿美元环比+0.15%/同比+3.57%连续13个月增长(11-11发布,不含汽车经销商及加油站) | 【11-18回填】美10月零售销售环比+0.2%(7482亿美元,同比+6.8%),较9月0.8%明显放缓;剔除汽车+0.6%/剔除汽车和汽油+0.5%/控制组+0.6%(8月来最大,均高于预期0.3);汽车及零部件-1.6%/家具-2.3%(大件耐用品拖累)/非店铺零售+1.2%(同比+11.8%)。fc0.0系11-16预填共识,实际预期口径0.1-0.2(财联社0.1/东财0.2),偏差<0.2pct。来源:财联社11-17 + 新华财经 + 东方财富 3源✅"
     },
     {
-      "id": "UK_CPI_20261117",
+      "id": "UK_CPI_20261118",
       "country": "UK",
       "country_name": "英国",
       "indicator": "CPI（同比）",
       "indicator_en": "CPI YoY",
       "frequency": "月度",
       "importance": 2,
-      "release_date": "2026-11-17",
+      "release_date": "2026-11-18",
       "release_time": "07:00",
       "timezone": "BST",
       "period": "2026-10",
@@ -19766,28 +19766,72 @@
       "source": "Census Bureau",
       "source_url": "",
       "unit": "%",
+      "actual": 0.0,
       "forecast": 0.0,
       "previous": 0.2,
-      "status": "upcoming",
-      "notes": "【2026-12-16预填】fc=0.0持平（新浪引观点网+腾讯+富途引华尔街见闻 3源✅；昨批\"约0.0\"命中），prev=0.2（10月环比）；今晚21:30 BJS发布（恐怖数据）；分项共识：除汽车-0.1（前值0.6）/除汽车汽油+0.4/控制组+0.4（前值0.6）；汽车10月-1.6后11月或回升，汽油价跌（11月-8.6%）+黑五网一折扣=下行风险（Jefferies）；背景：美元106高位/FOMC上周加息25bp至4.00-4.25%/CME 1月加息85% [_fill_20261216]"
+      "status": "released",
+      "notes": "【2026-12-16预填】fc=0.0持平（新浪引观点网+腾讯+富途引华尔街见闻 3源✅；昨批\"约0.0\"命中），prev=0.2（10月环比）；今晚21:30 BJS发布（恐怖数据）；分项共识：除汽车-0.1（前值0.6）/除汽车汽油+0.4/控制组+0.4（前值0.6）；汽车10月-1.6后11月或回升，汽油价跌（11月-8.6%）+黑五网一折扣=下行风险（Jefferies）；背景：美元106高位/FOMC上周加息25bp至4.00-4.25%/CME 1月加息85% [_fill_20261216]【2026-12-17回填】actual=0.0环比持平=符合预期（商务部官方+新华财经/cnfin+财联社+华尔街见闻+央广网 5源✅）；零售+食品服务销售总额7487亿美元；10月由0.2上修至0.3（previous字段保留原报0.2口径）；除汽车0.0好于预期-0.1；除汽油+0.7超预期0.4；控制组+0.7超预期0.4（接近两倍，创8月来最大），控制组同比6.1%创2022-09以来新高=GDP上修预期升温；汽油站销售-5.3%（拖累整体约0.48pct，油价下跌掩盖消费韧性：加油少花约36亿美元恰被其他零售餐饮+36亿美元对冲）；13个分项9升2平，仅建材与汽油站下降；餐饮/百货/线上均增。市场：FedWatch明年1月加息25bp概率80.4%（21财经引CME），10Y美债4.903%；增速轨迹8月1.5→9月0.8→10月0.3→11月0.0连续第三个月放缓 [_fix_20261217]"
     },
     {
-      "id": "UK_CPI_20261217",
+      "id": "UK_CPI_20261216",
       "country": "UK",
       "country_name": "英国",
       "indicator": "CPI（同比）",
       "indicator_en": "CPI YoY",
       "frequency": "月度",
       "importance": 2,
-      "release_date": "2026-12-17",
+      "release_date": "2026-12-16",
       "release_time": "07:00",
       "timezone": "BST",
       "period": "2026-11",
       "source": "Office for National Statistics",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming",
-      "notes": ""
+      "actual": 3.6,
+      "forecast": 3.7,
+      "previous": 3.6,
+      "status": "released",
+      "notes": "【2026-12-17回填】ONS 12-16周三07:00 GMT=15:00 BJS发布11月CPI：同比3.6%持平前值（低于市场预期3.7-3.8⚠️，一年来最高水平持平）；环比-0.3%（预期-0.1 miss，前值+0.5）；核心CPI同比2.8%（低于预期2.9⚠️，与前值持平）、核心环比-0.2%（略低于预期-0.1）；RPI同比4.5%（前值4.2）；输入PPI年率10%（前值修正11%）、输出PPI年率5.0%、核心输出3.1%——上游压力仍在积累。结构：燃油价格大幅回落压制通胀上行，服装（零售商缩减折扣）与食品通胀回升；服务业通胀持平。分析：暂缓或系短期现象——明年1月受监管能源资费上调+油气成本滞后传导，反弹风险仍存。市场：BoE 12-17决议（年内最后一次）加息预期略降温但连续第二月加息概率仍偏高（路透12-11调查34/60预计加息至4.25%）；11月BoE已8:1加息25bp至4.00%（三年多来首次）。来源：ONS+新华财经/cnfin+中新社伦敦电+新浪 4源✅；日期根治：模式around_day(17,3)偏早（第6次同型），UK_CPI_20261217改名20261216+DATE_OVERRIDES 2026-12→12-16；10月CPI同类遗留一并根治（UK_CPI_20261117改名20261118，实际11-18发布） [_fix_20261217]"
+    },
+    {
+      "id": "US_INDUSTRIAL_OUTPUT_20261216",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "工业产出（环比）",
+      "indicator_en": "Industrial Production MoM",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2026-12-16",
+      "release_time": "22:15",
+      "timezone": "BJS",
+      "period": "2026-11",
+      "source": "美联储（G.17）",
+      "unit": "%",
+      "actual": -0.1,
+      "forecast": 0.1,
+      "previous": -0.4,
+      "status": "released",
+      "notes": "【2026-12-17补录·日历外】11月工业产出环比-0.1%（预期+0.1 miss⚠️，连续两月收缩，10月-0.4）；同比+1.84%为2022-09以来最快（年度修订下调部分历史增速）；制造业产值-0.2%（预期+0.1 miss，8月来最大降幅，10月由0.3上修至0.4；同比+2.0%）；采矿业+2.1%（2月来最大）、公用事业-2.2%；剔除矿业约-0.4%；产能利用率76.7%符合预期（10月76.9上修）；商业设备-1.1%（2024-10来最大）、耐用品-0.6%、汽车-1.6%（组装量1088→1071万辆年率）；来源：美联储G.17+新华财经/cnfin+财联社+中国基金报+SMM 5源✅ [_fix_20261217]"
+    },
+    {
+      "id": "US_PMI_FLASH_20261216",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "S&P Global 综合PMI 初值",
+      "indicator_en": "S&P Global US Composite PMI Flash",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2026-12-16",
+      "release_time": "21:45",
+      "timezone": "BJS",
+      "period": "2026-12",
+      "source": "S&P Global",
+      "unit": "",
+      "actual": 51.3,
+      "forecast": null,
+      "previous": 53.7,
+      "status": "released",
+      "notes": "【2026-12-17补录·日历外】12月综合PMI初值51.3（11月53.7，显著走低）；制造业52.2（预期54不及⚠️，11月53.8，创十个月新低，低于彭博调查所有经济学家预期）；服务业51.7（预期54.5 miss⚠️，11月53.8）；制造业产出分项跌入收缩区间创21个月新低；需求放缓同时投入成本通胀再加速、销售价格涨幅收窄=利润率承压；Williamson：对应12月GDP年化仅约1.0%——与11月工业产出-0.1%互证'软硬数据'同步走弱；来源：S&P Global+新华财经/cnfin+SMM+央广网 4源✅ [_fix_20261217]"
     },
     {
       "id": "US_JOBLESS_CLAIMS_20261217",
@@ -19804,9 +19848,10 @@
       "source": "Department of Labor",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
+      "forecast": 19.5,
       "previous": 19.3,
       "status": "upcoming",
-      "notes": "【2026-12-16预填】previous=19.3万（US_JOBLESS_CLAIMS_20261210 actual，period 12-03当周原报口径）[_fill_20261216]"
+      "notes": "【2026-12-16预填】previous=19.3万（US_JOBLESS_CLAIMS_20261210 actual，period 12-03当周原报口径）[_fill_20261216]；【2026-12-17预填】fc=19.5万（金十日历预期19.5/前值19.3咬合✅单源⚠️；富拓稿\"22.5万\"与前值19.3矛盾且日期锚点错乱（自称12-18）系旧稿弃用）；今晚21:30 BJS发布；背景：续请166.1万低位+裁员意愿极低\"低招聘低裁员\"格局延续 [_fix_20261217]"
     },
     {
       "id": "US_FOMC_2026-12-17",
@@ -19824,7 +19869,7 @@
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "unit": "%",
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-17幽灵标注】12月议息实际12-8/9举行、决议12-9 14:00 ET=12-10 03:00 BJS，已回填于US_FOMC_2026-12-10（12:0全票加息25bp至4.00-4.25%）；本事件系模式幽灵，不采数。后续：点阵图2027年末中值4.6%指向明年再加息2-3次（9人2次/8人3次/1人降息），FedWatch 1月加息25bp概率80.4%；市场预计2027年1月与3月各加息25bp [_fix_20261217]"
     },
     {
       "id": "CN_LPR_1Y_20261220",
@@ -20637,8 +20682,9 @@
       "source": "Census Bureau",
       "source_url": "",
       "unit": "%",
+      "previous": 0.0,
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-17预填】previous=0.0（US_RETAIL_20261216 actual，11月环比原报口径） [_fix_20261217]"
     },
     {
       "id": "UK_CPI_20270118",
@@ -20655,8 +20701,9 @@
       "source": "Office for National Statistics",
       "source_url": "",
       "unit": "%",
+      "previous": 3.6,
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-17预填】previous=3.6（UK_CPI_20261216 actual，11月口径） [_fix_20261217]"
     },
     {
       "id": "CN_LPR_1Y_20270120",
@@ -21463,6 +21510,24 @@
       "timezone": "EST",
       "period": "2027-01",
       "source": "Census Bureau",
+      "source_url": "",
+      "unit": "%",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "UK_CPI_20270217",
+      "country": "UK",
+      "country_name": "英国",
+      "indicator": "CPI（同比）",
+      "indicator_en": "CPI YoY",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-17",
+      "release_time": "07:00",
+      "timezone": "BST",
+      "period": "2027-01",
+      "source": "Office for National Statistics",
       "source_url": "",
       "unit": "%",
       "status": "upcoming",
