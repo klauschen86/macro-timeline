@@ -757,6 +757,12 @@ DATE_OVERRIDES = {
     ("EU_PMI_SVC_FLASH", "2026-12"): "2026-12-16",
     ("EU_PMI_COMPOSITE_FLASH", "2026-12"): "2026-12-16",
     ("US_DURABLE_GOODS", "2026-12"): "2026-12-23",
+    # 2026-12-23 补充（初请圣诞周提前：DOL 惯例圣诞/感恩节周提前至周三，goldprice
+    # 12-20~12-23 周预览"December 23 at 8:30am EST"+TE/heygotrade 多源✅，fxblue 报
+    # 12-24 少数口径；与 2026-11-25 感恩节周先例一致。注意：初请系周度模式
+    # generate_weekly_jobless_claims 独立生成、不走本 override，12-24 幽灵以
+    # calendar.json notes 标注处理，此条仅作日期裁决记录）：
+    ("US_JOBLESS_CLAIMS", "2026-12"): "2026-12-23",
 }
 
 
