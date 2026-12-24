@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-23 (fixed)",
+    "generated_at": "2026-12-24 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
     "total_events": 1155,
-    "upcoming_events": 103,
-    "released_events": 661,
+    "upcoming_events": 97,
+    "released_events": 667,
     "pending_events": 391,
-    "upcoming_with_forecast": 5,
-    "historical_events": 1052,
+    "upcoming_with_forecast": 0,
+    "historical_events": 1058,
     "data_from": "2025-12-15",
     "data_to": "2027-02-23",
     "by_country": {
@@ -20264,10 +20264,11 @@
       "source": "Census Bureau",
       "source_url": "",
       "unit": "%",
+      "actual": -1.6,
       "forecast": -0.5,
       "previous": 0.2,
-      "status": "upcoming",
-      "notes": "【2026-12-22日期根治+预填】⭐11月耐用品订单初值实际12-23（周三）21:30 BJS发布（BEA日程，Yahoo财经下周備忘+同花顺CBCX周度前瞻+fxblue+heygotrade/TE 4源✅），原模式12-28错位根治（DATE_OVERRIDES已加）。预填fc=-0.5/prev=0.2（10月actual=0.2咬合✅，Yahoo備忘与TE双源fc一致）。同窗口：个人收支/新屋销售/Q3 GDP终值（均12-23） [_fix_20261222]"
+      "status": "released",
+      "notes": "【2026-12-22日期根治+预填】⭐11月耐用品订单初值实际12-23（周三）21:30 BJS发布（BEA日程，Yahoo财经下周備忘+同花顺CBCX周度前瞻+fxblue+heygotrade/TE 4源✅），原模式12-28错位根治（DATE_OVERRIDES已加）。预填fc=-0.5/prev=0.2（10月actual=0.2咬合✅，Yahoo備忘与TE双源fc一致）。同窗口：个人收支/新屋销售/Q3 GDP终值（均12-23） [_fix_20261222]【2026-12-24回填】11月耐用品订单初值环比 actual=-1.6%（预期-0.5~-0.6大miss⚠️，五连增终结，总额3406亿-57亿；10月0.2下修0.1，previous保留原报0.2口径）；运输设备-4.3%（-51亿占降幅~90%，近4月3降）；剔运输-0.2%/剔国防-2.1%（国防为主要支撑）；核心资本品订单(非国防剔飞机)-1.5%至880亿=9月以来最低（5-10月连增终结，同比仍+14.1%）；发货-0.2%/未交付+0.5%=在手需求未减。总降幅主体系飞机订单波动，企业设备订单单月转负更值得关注但尚不足以判断资本开支趋势逆转。Census官方+智通+DowJones/Morningstar+新华财经+investinglive 5源✅"
     },
     {
       "id": "US_PCE_20261223",
@@ -20283,11 +20284,11 @@
       "period": "2026-11",
       "source": "美国经济分析局(BEA)",
       "unit": "",
-      "actual": null,
+      "actual": 3.8,
       "forecast": 3.7,
       "previous": 3.8,
-      "status": "upcoming",
-      "notes": "【2026-12-22补录·日历外+预填】⭐11月PCE 12-23（周三）21:30 BJS发布（BEA官方日程，stocknews.ai日程表+Cleveland Fed nowcast+fxblue+CBCX 4源✅；日历无12月模式事件）。同比fc=3.7/prev=3.8（stocknews.ai 3.7+Cleveland nowcast 3.70双源✅；investing引路透'加速至3.4'口径分歧⚠️）；环比fc 0.0-0.1（TE 0.0，油价回落主导）。美联储12-9加息后首份PCE、2027加息定价核心窗口 [_fix_20261222]"
+      "status": "released",
+      "notes": "【2026-12-22补录·日历外+预填】⭐11月PCE 12-23（周三）21:30 BJS发布（BEA官方日程，stocknews.ai日程表+Cleveland Fed nowcast+fxblue+CBCX 4源✅；日历无12月模式事件）。同比fc=3.7/prev=3.8（stocknews.ai 3.7+Cleveland nowcast 3.70双源✅；investing引路透'加速至3.4'口径分歧⚠️）；环比fc 0.0-0.1（TE 0.0，油价回落主导）。美联储12-9加息后首份PCE、2027加息定价核心窗口 [_fix_20261222]【2026-12-24回填】11月PCE同比 actual=3.8（预期3.7 miss⚠️超预期；环比+0.1% vs fc 0.0%超预期；10月3.8上修至3.9，previous保留原报3.8口径）；个人收入+0.3%/名义消费+0.4%/实际消费+0.3%/储蓄率4.2%。市场：CME 2027年1月加息25bp概率85%、3月再加息概率>50%（12-9加息后首份PCE，紧缩叙事强化，12-9已加息至4.00-4.25%）。BEA官方(Personal Income and Outlays Nov 2026)+新华英文+央视财经+新华财经cnfin+大河财立方 5源✅（妙想/tdx MCP未暴露，官方+多源替代双源）"
     },
     {
       "id": "US_PCE_CORE_20261223",
@@ -20303,11 +20304,11 @@
       "period": "2026-11",
       "source": "美国经济分析局(BEA)",
       "unit": "",
-      "actual": null,
+      "actual": 3.4,
       "forecast": 3.3,
       "previous": 3.3,
-      "status": "upcoming",
-      "notes": "【2026-12-22补录·日历外+预填】⭐11月核心PCE同比fc=3.3/prev=3.3（持平，stocknews.ai+fxblue 3.3-3.4；heygotrade引CNBC 3.2口径分歧⚠️）；环比fc=0.2放缓（TE+CBCX：连续三月0.3后预期0.2；大行区间0.20-0.26）。美联储最看重通胀指标——若核心环比如预期放缓则缓加息叙事增强，超预期则强化1月加息押注 [_fix_20261222]"
+      "status": "released",
+      "notes": "【2026-12-22补录·日历外+预填】⭐11月核心PCE同比fc=3.3/prev=3.3（持平，stocknews.ai+fxblue 3.3-3.4；heygotrade引CNBC 3.2口径分歧⚠️）；环比fc=0.2放缓（TE+CBCX：连续三月0.3后预期0.2；大行区间0.20-0.26）。美联储最看重通胀指标——若核心环比如预期放缓则缓加息叙事增强，超预期则强化1月加息押注 [_fix_20261222]【2026-12-24回填】11月核心PCE同比 actual=3.4（预期3.3 miss⚠️，前值3.3，创2023-11以来新高=三年新高；环比+0.2%符合预期、低于前值0.3%=能源回落放缓月度涨价但同比仍抬）。⚠️央视财经稿称3.4\"符合预期\"口径分歧（新华英文/上证报/智通均3.4 vs 预期3.3 miss，采信后者）。能源回落未传导=企业捂价（FHN Financial：夏季墨西哥湾停火U型反转后企业推迟降价直至成本确定性回落）。BEA官方+新华英文+上证报+智通 4源✅"
     },
     {
       "id": "US_GDP_FINAL_20261223",
@@ -20323,11 +20324,11 @@
       "period": "2026-Q3",
       "source": "美国经济分析局(BEA)",
       "unit": "",
-      "actual": null,
+      "actual": 4.3,
       "forecast": 4.3,
       "previous": 4.3,
-      "status": "upcoming",
-      "notes": "【2026-12-22补录·日历外+预填】⭐Q3 GDP终值12-23 21:30 BJS（investing+Yahoo備忘+CBCX+fxblue 4源✅）。fc=4.3/prev=4.3（二估4.3系11-25官方修正值、较初值3.4大幅上修——南华周报：个人消费+4.2%/非住宅固投+16.1%（设备+21.8%，AI与基建主推））；同窗口Q3核心PCE季率终值fc 2.5/平减指数终值1.9（Yahoo備忘）。增长强劲+通胀粘性=鹰派组合，与11月PCE同批发布 [_fix_20261222]"
+      "status": "released",
+      "notes": "【2026-12-22补录·日历外+预填】⭐Q3 GDP终值12-23 21:30 BJS（investing+Yahoo備忘+CBCX+fxblue 4源✅）。fc=4.3/prev=4.3（二估4.3系11-25官方修正值、较初值3.4大幅上修——南华周报：个人消费+4.2%/非住宅固投+16.1%（设备+21.8%，AI与基建主推））；同窗口Q3核心PCE季率终值fc 2.5/平减指数终值1.9（Yahoo備忘）。增长强劲+通胀粘性=鹰派组合，与11月PCE同批发布 [_fix_20261222]【2026-12-24回填】Q3 GDP终值年化季率 actual=4.3 ✅fc命中（与二估持平，较Q2 2.2明显加快；初值3.4→二估4.3→终值4.3）；投资/出口上修抵消消费下修、进口下修。同窗口：Q3核心PCE季率终值2.6%（上修0.1）/PCE价格指数2.2%（上修0.1）/国内购买价格指数2.8%（上修0.1）/实际最终私人国内销售5.5%（下修0.3）；企业利润+2009亿（下修52亿）。经济韧性+通胀顽固=CME 1月加息85%。BEA官方(GDP Third Estimate)+新华CRI+上证报 3源✅"
     },
     {
       "id": "US_NEW_HOME_SALES_20261223",
@@ -20343,11 +20344,11 @@
       "period": "2026-11",
       "source": "美国普查局(Census)",
       "unit": "",
-      "actual": null,
+      "actual": 56.2,
       "forecast": 65.5,
       "previous": 70.1,
-      "status": "upcoming",
-      "notes": "【2026-12-22补录·日历外+预填】⭐11月新屋销售12-23 22:00 BJS（Census，Yahoo備忘+investing+CBCX 3源✅）。fc=65.5万套/prev=70.1万套（Yahoo備忘+investing 701K prior咬合✅；TE预期环比-5.8%方向一致）——高房贷利率（7.32%）压制，10月+14.2%跳升后回落 [_fix_20261222]"
+      "status": "released",
+      "notes": "【2026-12-22补录·日历外+预填】⭐11月新屋销售12-23 22:00 BJS（Census，Yahoo備忘+investing+CBCX 3源✅）。fc=65.5万套/prev=70.1万套（Yahoo備忘+investing 701K prior咬合✅；TE预期环比-5.8%方向一致）——高房贷利率（7.32%）压制，10月+14.2%跳升后回落 [_fix_20261222]【2026-12-24回填】11月新屋销售年化 actual=56.2万套（预期65.5大miss⚠️=56.2万套远逊预期；10月70.1下修至63.2，previous保留原报70.1口径）；高房贷利率（7.32%）压制，10月+14.2%跳升后大幅回落。Census（新华财经引商务部+cnfin 2源✅，当月值非CLI覆盖惯例）"
     },
     {
       "id": "US_JOBLESS_CLAIMS_20261223",
@@ -20365,8 +20366,10 @@
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
       "previous": 18.1,
-      "status": "upcoming",
-      "notes": "【2026-12-22预填+日期分歧标注】prev=18.1（至12-18当周actual咬合✅）。⭐圣诞周发布日多源分歧：TE/heygotrade报12-23与PCE同批提前一天、investing提示日历feed同时出现12-23/12-24（holiday quirk）、fxblue报12-24 21:30 BJS——晨间以DOL官方为准核实后修正日期或回填；上周18.1万创逾57年低位（⚠️花旗：多州失业保险系统遭网络攻击致低值含技术性扰动，恢复后或反弹） [_fix_20261222] | 2026-12-23 日期根治：圣诞周提前发布（周三 21:30 BJS），goldprice 12-20~12-23 周预览（\"December 23 at 8:30am EST\"）+TE/heygotrade 多源支持 12-23，fxblue 报 12-24 少数口径；DOL 惯例圣诞/感恩节周提前至周三，与 2026-11-25 感恩节周先例一致；prev=18.1（至 12-12 当周，57 年来最低，花旗提示网络攻击致低值含技术性扰动）。注：周度模式（generate_weekly_jobless_claims）不走 DATE_OVERRIDES，12-24 模式幽灵以 notes 标注处理（FOMC 幽灵先例）。"
+      "status": "released",
+      "notes": "【2026-12-22预填+日期分歧标注】prev=18.1（至12-18当周actual咬合✅）。⭐圣诞周发布日多源分歧：TE/heygotrade报12-23与PCE同批提前一天、investing提示日历feed同时出现12-23/12-24（holiday quirk）、fxblue报12-24 21:30 BJS——晨间以DOL官方为准核实后修正日期或回填；上周18.1万创逾57年低位（⚠️花旗：多州失业保险系统遭网络攻击致低值含技术性扰动，恢复后或反弹） [_fix_20261222] | 2026-12-23 日期根治：圣诞周提前发布（周三 21:30 BJS），goldprice 12-20~12-23 周预览（\"December 23 at 8:30am EST\"）+TE/heygotrade 多源支持 12-23，fxblue 报 12-24 少数口径；DOL 惯例圣诞/感恩节周提前至周三，与 2026-11-25 感恩节周先例一致；prev=18.1（至 12-12 当周，57 年来最低，花旗提示网络攻击致低值含技术性扰动）。注：周度模式（generate_weekly_jobless_claims）不走 DATE_OVERRIDES，12-24 模式幽灵以 notes 标注处理（FOMC 幽灵先例）。【2026-12-24回填】初请(至12-19当周)actual=18.1万，与前值18.1持平不变（DOL官方：unchanged from previous week's unrevised level；连续2周处57年低位区=花旗提示网络攻击技术性扰动后反弹未现，圣诞周未现预期反弹）；四周均值18.45万（前值18.7降0.25万）；续请(12-12当周)165.2万降1.9万（前值下修167.1）；预期口径分歧：财联社18.8/cnfin 19（fc取18.8）。DOL官方新闻稿(20261898)+财联社+cnfin/新华财经+大河财立方 4源✅",
+      "actual": 18.1,
+      "forecast": 18.8
     },
     {
       "id": "US_JOBLESS_CLAIMS_20261224",
@@ -20402,7 +20405,7 @@
       "source_url": "",
       "unit": "万套",
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-24幽灵标注·不采数】11月新屋销售实际已于12-23（周三）发布（US_NEW_HOME_SALES_20261223 actual=56.2万套），本条系月度模式机械生成的幽灵，且12-25圣诞全球休市无发布，以US_NEW_HOME_SALES_20261223为准 [_fill_20261224]"
     },
     {
       "id": "JP_CPI_20261225",
