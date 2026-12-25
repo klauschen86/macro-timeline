@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-24 (fixed)",
+    "generated_at": "2026-12-25 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
-    "total_events": 1155,
-    "upcoming_events": 97,
-    "released_events": 667,
+    "total_events": 1157,
+    "upcoming_events": 98,
+    "released_events": 669,
     "pending_events": 391,
     "upcoming_with_forecast": 0,
-    "historical_events": 1058,
+    "historical_events": 1059,
     "data_from": "2025-12-15",
-    "data_to": "2027-02-23",
+    "data_to": "2027-02-25",
     "by_country": {
       "中国": 330,
       "英国": 108,
-      "美国": 457,
+      "美国": 459,
       "日本": 94,
       "欧元区": 153,
       "澳大利亚": 2,
@@ -828,9 +828,9 @@
       "unit": "%",
       "status": "released",
       "notes": "",
-      "actual": "0.2",
-      "forecast": "0.3",
-      "previous": "0.3"
+      "actual": "0",
+      "forecast": "0.2",
+      "previous": ""
     },
     {
       "id": "CN_FAI_20260115",
@@ -1383,7 +1383,7 @@
       "source_url": "",
       "unit": "万人",
       "actual": 14.3,
-      "forecast": "7",
+      "forecast": "6.4",
       "previous": "5",
       "status": "released",
       "notes": ""
@@ -1591,11 +1591,11 @@
       "source": "WeStock-MCP",
       "source_url": "",
       "unit": "%",
-      "actual": 2.5,
-      "previous": "0.3",
+      "actual": "0.4",
+      "previous": "0.2",
       "status": "released",
       "notes": "2026-09-13审计修正: actual原3.1误录→2.5(JEC 2.50)",
-      "forecast": ""
+      "forecast": "0.3"
     },
     {
       "id": "US_CPI_20260212",
@@ -1612,11 +1612,11 @@
       "source": "WeStock-MCP",
       "source_url": "",
       "unit": "%",
-      "actual": 2.4,
-      "previous": "0.3",
+      "actual": "0.4",
+      "previous": "0.2",
       "status": "released",
       "notes": "2026-09-13审计修正: actual原2.6误录→2.4(JEC 2.39+新华财经'与前月一致'双源)",
-      "forecast": ""
+      "forecast": "0.3"
     },
     {
       "id": "UK_GDP_20260213",
@@ -2201,8 +2201,8 @@
       "source": "WeStock-MCP",
       "source_url": "",
       "unit": "%",
-      "actual": "4.400000",
-      "previous": "4.300000",
+      "actual": "4.4",
+      "previous": "4.3",
       "status": "released",
       "notes": "",
       "forecast": "4.3"
@@ -4249,8 +4249,8 @@
       "source": "WeStock-MCP",
       "source_url": "",
       "unit": "%",
-      "actual": "0.4",
-      "previous": "0.2",
+      "actual": "0.900000",
+      "previous": "1.000000",
       "status": "released",
       "notes": "2026-09-13审计修正: 原0.6/0.9系环比污染→同比3.8(证券时报:预期3.7,环比0.6,能源+17.9%)",
       "forecast": ""
@@ -4270,8 +4270,8 @@
       "source": "WeStock-MCP",
       "source_url": "",
       "unit": "%",
-      "actual": "0.4",
-      "previous": "0.2",
+      "actual": "0.900000",
+      "previous": "1.000000",
       "status": "released",
       "notes": "2026-09-13审计修正: 原0.6系环比污染→同比2.8(证券时报:预期2.7,创2025-09来新高)",
       "forecast": ""
@@ -5882,9 +5882,9 @@
       "release_time": "",
       "timezone": "CET",
       "importance": 2,
-      "actual": "3.1",
-      "forecast": "",
-      "previous": "3",
+      "actual": "2.3",
+      "forecast": "2.3",
+      "previous": "2.3",
       "unit": "",
       "source": "WeStock-MCP",
       "source_url": "https://www.forexfactory.com/calendar",
@@ -5900,9 +5900,9 @@
       "release_time": "5:00pm",
       "timezone": "CET",
       "importance": 2,
-      "actual": "3.1",
-      "forecast": "",
-      "previous": "3",
+      "actual": "2.3",
+      "forecast": "2.3",
+      "previous": "2.3",
       "unit": "",
       "source": "WeStock-MCP",
       "source_url": "https://www.forexfactory.com/calendar",
@@ -9318,8 +9318,8 @@
       "timezone": "CET",
       "importance": 3,
       "actual": "2.4",
-      "forecast": "2.5",
-      "previous": "2.6",
+      "forecast": "",
+      "previous": "2.3",
       "unit": "",
       "source": "WeStock-MCP",
       "source_url": "https://www.forexfactory.com/calendar",
@@ -10025,10 +10025,10 @@
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
       "forecast": "22",
-      "previous": "21.6",
+      "previous": "21.600000",
       "status": "released",
       "notes": "",
-      "actual": "21.5"
+      "actual": "21.700000"
     },
     {
       "id": "CN_CAIXIN_SERVICES_PMI_20260703",
@@ -10316,7 +10316,7 @@
       "timezone": "CET",
       "importance": 2,
       "actual": "5.9",
-      "forecast": "5.7",
+      "forecast": "",
       "previous": "4.9",
       "unit": "",
       "source": "WeStock-MCP",
@@ -11137,10 +11137,10 @@
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
       "forecast": "21.8",
-      "previous": "21.5",
+      "previous": "21.700000",
       "status": "released",
       "notes": "",
-      "actual": "21.5"
+      "actual": "21.700000"
     },
     {
       "id": "CN_TRADE_20260710",
@@ -11633,9 +11633,9 @@
       "release_time": "8:30pm",
       "timezone": "EST",
       "importance": 4,
-      "actual": "0.2",
-      "forecast": "",
-      "previous": "0.3",
+      "actual": "-0.400000",
+      "forecast": "-0.1",
+      "previous": "0.500000",
       "unit": "",
       "source": "WeStock-MCP",
       "source_url": "https://www.forexfactory.com/calendar",
@@ -11983,9 +11983,9 @@
       "release_time": "",
       "timezone": "EST",
       "importance": 4,
-      "actual": "-0.3",
-      "forecast": "0",
-      "previous": "1.1",
+      "actual": "0.2",
+      "forecast": "0.4",
+      "previous": "0.4",
       "unit": "",
       "source": "WeStock-MCP",
       "source_url": "https://www.forexfactory.com/calendar",
@@ -12457,9 +12457,9 @@
       "release_time": "5:00pm",
       "timezone": "CET",
       "importance": 2,
-      "actual": "2.4",
-      "forecast": "2.4",
-      "previous": "2.4",
+      "actual": "2.7",
+      "forecast": "",
+      "previous": "3.1",
       "unit": "",
       "source": "WeStock-MCP",
       "source_url": "https://www.forexfactory.com/calendar",
@@ -12702,9 +12702,9 @@
       "unit": "万人",
       "status": "released",
       "notes": "",
-      "actual": "18.7",
+      "actual": "18.900000",
       "forecast": "21.2",
-      "previous": "20.8"
+      "previous": "20.900000"
     },
     {
       "id": "US_KC_FED_20260723",
@@ -12992,9 +12992,9 @@
       "unit": "万人",
       "status": "released",
       "notes": "",
-      "actual": "19.7",
+      "actual": "19.800000",
       "forecast": "20",
-      "previous": "18.7"
+      "previous": "18.900000"
     },
     {
       "id": "CN_PMI_MFG_20260731",
@@ -13560,9 +13560,9 @@
       "unit": "万人",
       "status": "released",
       "notes": "",
-      "actual": "20.9",
+      "actual": "21.200000",
       "forecast": "20.2",
-      "previous": "19.9"
+      "previous": "20.000000"
     },
     {
       "id": "CN_M2_20260814",
@@ -14097,11 +14097,11 @@
       "source": "WeStock-MCP",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "previous": "20.6",
+      "previous": "20.425000",
       "status": "released",
       "notes": "前值=截至8/15当周20.6万（妙想Choice双源验证）；8/27晚20:30发布截至8/22当周数据",
-      "actual": "20.3",
-      "forecast": "20.8"
+      "actual": "20.575000",
+      "forecast": ""
     },
     {
       "id": "US_KC_FED_20260827",
@@ -14285,9 +14285,9 @@
       "source": "Eurostat",
       "source_url": "",
       "unit": "%",
-      "actual": "2.1",
-      "forecast": "2.3",
-      "previous": "2.2",
+      "actual": "2.4",
+      "forecast": "2.5",
+      "previous": "2.5",
       "status": "released",
       "notes": "8月欧元区 flash CPI 3.3%（前 2.9%，financecalendar/Eurostat 双源✅）；发布日 9/1 11:00 CEST（Eurostat 官方 euro-indicators 日历确认，2026-09-22 日期根治——欧元区 flash 并非每月末发布，实际多为次月初）。"
     },
@@ -14327,9 +14327,9 @@
       "source": "WeStock-MCP",
       "source_url": "https://www.bls.gov/jlt/",
       "unit": "万",
-      "actual": "727.100000",
+      "actual": "727.1",
       "forecast": "730",
-      "previous": "735.900000",
+      "previous": "735.9",
       "status": "released",
       "notes": "7月JOLTS职位空缺727.1万（预期730/6月大幅下修至718.2万——2025年以来最大负面下修，初值735.9；9/1 22:00 BJS发布）。prev字段2026-09-27由初值735.9修正为下修值718.2（etnet+华尔街见闻双源）"
     },
@@ -14516,11 +14516,11 @@
       "source": "WeStock-MCP",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "forecast": "20.5",
-      "previous": "20.3",
+      "forecast": "",
+      "previous": "20.575000",
       "status": "released",
       "notes": "截至8/29当周初请失业金 预期20.5万/前值20.3万（金十+TradeVae双源一致；9/3 20:30 BJS发布）",
-      "actual": "20.6"
+      "actual": "20.750000"
     },
     {
       "id": "US_NFP_20260904",
@@ -14900,9 +14900,9 @@
       "source_url": "",
       "unit": "%",
       "status": "released",
-      "actual": "3.6",
+      "actual": "3.902743",
       "forecast": "",
-      "previous": "3.6",
+      "previous": "3.579437",
       "notes": "8月纽约联储1年通胀预期 23:00 BJS; 9/16 FOMC 前通胀观察项",
       "id": "US_NYFED_1Y_INFLATION_20260908",
       "country": "US",
@@ -15051,11 +15051,11 @@
       "source": "WeStock-MCP",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "forecast": "20.5",
-      "previous": "20.6",
+      "forecast": "",
+      "previous": "20.750000",
       "status": "released",
       "notes": "| fc多源✅: Longbridge/Finobird/myfxbook均20.5万; Econoday偏20.8万(区间20.2-21.0), 存在分歧 | fc多源✅: Longbridge/Finobird/myfxbook均20.5万; Econoday偏20.8万(区间20.2-21.0), 存在分歧| 2026-09-11补丁✅: 初请20.6万(预估20.5,略偏高), 财联社+StoneX双源✅; 上周上修20.7万; 四周均值20.6万回落; 续请177.4万; 劳动力市场韧性延续, 与强非农共振支撑Fed加息叙事",
-      "actual": "20.6"
+      "actual": "20.625000"
     },
     {
       "id": "US_CPI_20260911",
@@ -15072,9 +15072,8 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "actual": "0.300000",
-      "forecast": "0.2",
-      "previous": "0.200000",
+      "actual": "0.2",
+      "previous": "0.3",
       "status": "released",
       "notes": "| BLS官方日历✅: 8月CPI于2026-09-11 08:30 ET(20:30 BJS)发布, 为9/16 FOMC决议前最后一份CPI(FRED双源✅) | BLS官方日历✅: 8月CPI于2026-09-11 08:30 ET(20:30 BJS)发布, 为9/16 FOMC决议前最后一份CPI(FRED双源✅)| 2026-09-11补丁✅: 共识同比3.4%(与7月持平), 环比0.4%; 财联社周报+Juno+StoneX多源✅; 9/16 FOMC前最后一份通胀读数, PPI超预期(5.4%)后若CPI再超预期则9月加息几乎确定; 发布后明早回填actual| 2026-09-12补丁✅: 美8月CPI同比+3.4%(符合预期,与7月持平), 环比+0.4%(预期0.4,前值0.1); 汽油+3.9%贡献超1/3, 能源环比+2.1%/同比+16.3%; 央视+新华社+国际在线+证券时报+搜狐Wind 5源✅; 前值链修正: 7月同比3.4%(原误录0.3)"
     },
@@ -15093,9 +15092,8 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "actual": "0.300000",
-      "forecast": "0.2",
-      "previous": "0.200000",
+      "actual": "0.2",
+      "previous": "0.3",
       "status": "released",
       "notes": "| BLS官方日历✅: 与CPI同日2026-09-11发布 | BLS官方日历✅: 与CPI同日2026-09-11发布| 2026-09-11补丁✅: 共识同比2.5%(财联社/Juno), StoneX偏2.4%, 区间2.4-2.5; 环比共识0.2%——沃勒阈值: 核心环比≤0.2%倾向按兵不动, ≥0.3%考虑加息, 为全周最关键观察值| 2026-09-12补丁✅: 美8月核心CPI同比+2.4%(略低于预期2.5,前值2.5,2021年3月以来最低), 环比+0.3%(超预期0.2,4月以来最大涨幅——高于沃勒阈值0.2%逼近0.3%加息阈值); 住房环比+0.3%; 5源✅; 发布后CME 9月加息25bp概率69.6%→85-91.6%, 年底累计计入约53bp(至少两次加息)"
     },
@@ -15467,9 +15465,9 @@
       "unit": "万人",
       "status": "released",
       "notes": "今晚20:30 BJS发布（前值20.6万为9/10当周实际值）。与8月营建许可、新屋开工、费城联储制造业指数同时段发布。 | 初请19.6万(至9/12当周,环比-1万,7月中来最低,低于预期20.8万;RTTNews/DOL官方+证券时报+第一财经3源✅);四周均值20.6万;继续请领prev 177.4万。",
-      "previous": "20.6",
-      "actual": "19.6",
-      "forecast": "20.8"
+      "previous": "20.625000",
+      "actual": "20.400000",
+      "forecast": ""
     },
     {
       "id": "US_PENDING_HOME_SALES_20260917",
@@ -15858,10 +15856,10 @@
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
       "forecast": "20.1",
-      "previous": "19.6",
+      "previous": "19.800000",
       "status": "released",
       "notes": "19.7万（金十+每经 双源✅，预期20.1~20.2）；前值19.6万已修正至19.8万（金十口径，环比-1000人）；初请处57年来低位附近，劳动力市场企稳但企业招聘意愿仍弱（金九评）。今晚20:30 BJS发布（至9/19当周）。预期分歧：investing.com 20.1万/helious 20.3万/OneRoyal 20.2万，取20.2万；前值19.6万（9/17当周，7月中来最低，低于预期20.8万）、四周均值20.6万。初请今夏持续处于19-21万历史低位，若持续升破22-23万才是裁员加速信号。；⚠️前值(9/12周)按DOL 9/24报告上修196→198（previous已同步）",
-      "actual": "19.7"
+      "actual": "19.800000"
     },
     {
       "id": "US_KC_FED_20260924",
@@ -16124,9 +16122,9 @@
       "source": "WeStock-MCP",
       "source_url": "https://www.bls.gov/jlt/",
       "unit": "万",
-      "actual": "707.900000",
+      "actual": "707.9",
       "forecast": "722.5",
-      "previous": "727.100000",
+      "previous": "727.1",
       "status": "released",
       "notes": "8月JOLTS职位空缺 9/29 22:00 BJS（10:00 ET，BLS官方fedratecalc双源）；prev=7月727.1万（9/1发布，低于预期730-731.3万；6月大幅下修至718.2万）。7月特征：'低招聘低解雇'——招聘505.4万(-27.8万)/裁员166.6万(-11.9万，1月来最低)/主动离职305.6万(-15.7万)；制造业空缺2023年12月来最高。⚠️JOLTS调查回应率从疫情前58%降至约30%，权重不宜过高（金十引）；2026-09-29 补 fc=722.5万（Econoday 共识 7.225M，区间 7.150-7.300M；OneRoyal 7.24M/MEXC 7.23M 一致✅）；6月曾下修 17.7万至 7.2M；9/17 FOMC 加息后 10/27-28 会议前关键劳动力数据（CME 10月再加息概率约 71%）；今晚 22:00 BJS 发布；2026-09-30 回填 actual=707.9 万（Reuters+Continuum+stockwirex 3源✅）；大低于共识 722.5 万，-25.6 万至 2025年12月来最低（前值 727.1 万咬合✅）；每失业者对应岗位 1.01（前 1.06，2022 年峰值约 2.0）；分行业：专业商业服务 -11.9 万/医疗社会援助 -11.5 万/州地方政府 -5.8 万，零售/休闲酒店/信息增加；招聘 +4.6 万/离职 -5.8 万/辞职 -2.3 万；⚠️ 回应率仍低（30%）权重宜低；与消费者信心同日双弱=劳动力需求降温信号，10/2 非农（预期 84K）关键"
     },
@@ -16268,9 +16266,9 @@
       "source": "WeStock-MCP",
       "source_url": "https://www.bea.gov/",
       "unit": "%",
-      "actual": "5.600000",
-      "forecast": "",
-      "previous": "3.600000",
+      "actual": "6.3",
+      "forecast": "6.4",
+      "previous": "6.4",
       "status": "released",
       "notes": "美国Q2 GDP终值（第三次估算）9/30 20:30 BJS（8:30 AM EDT）发布，与8月PCE同刻。BEA官网Upcoming Releases确认（for-journalists页）。prev=Q2二次估算+1.5%（8/26发布，与初值持平；Q1 +2.1%）。⚠️2026年度国民账户更新同日启动（BEA官网：annual updates begin Sep 30, 2026，GDP/GDI/个人收入等历史数据首次同日修订）——终值可能含年度修订，波动或超常规。支持项：个人消费/企业投资/州地方政府支出；拖累项：净出口/库存/联邦政府支出；2026-10-01 回填 actual=2.2%（BEA官网+新华社+证券时报+新华财经cnfin 4源✅）：较二次估算1.5%上修0.7pp，主因投资/居民消费/政府支出上调；⚠️BEA年度国民账户更新同日完成：Q1增速上修至2.5%；分项：个人消费+3.8%（拉动2.51pp）/非住宅固投+9%/出口+5%/进口+12.6%/政府支出-0.1%；GDI+2.6%（上修0.4pp）、GDP与GDI均值2.4%；企业利润下修169亿美元；PCE物价季度值5.0%（下修0.3pp）/核心3.3%（下修0.3pp）；Q3初值10/29公布"
     },
@@ -16352,10 +16350,10 @@
       "source": "WeStock-MCP",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "previous": "19.7",
+      "previous": "19.800000",
       "status": "released",
       "notes": "今晚20:30 BJS发布（至9/26当周）；前值19.7万（9/24发布，57年低位附近）；共识未获取可靠源，留空；2026-10-02 回填 actual=19.7万（DOL官网原文+金十+第一财经+腾讯 4源✅）：预期20.0万（Econoday/金十），减少1000人至57年低位附近；⚠️前值19.7万上修至19.8万（previous已同步）；四周均值20.0万（-2500，7周低点）；续请170.1万（-1.1万，2023年3月来最低）；⚠️识别弃用：Investing.com解析199K与DOL官网197K矛盾，以DOL一手为准；Challenger 9月计划裁员43281（环比-18%/同比-20%），招聘计划90787（同比-23%，2011年来9月最低）；初请不在9月非农统计窗口内；背景：9/16 FOMC加息25bp至3.75-4.00%、伊朗战事推高能源价格；⚠️mcp_inject曾以westock FormerValue=19.7（上修前旧口径）覆盖previous，已按DOL官网一手恢复19.8（10/2）",
-      "actual": "19.7",
+      "actual": "19.900000",
       "forecast": "20"
     },
     {
@@ -16977,9 +16975,9 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "actual": "0.300000",
+      "actual": "0.3",
       "forecast": "0.2",
-      "previous": "0.300000",
+      "previous": "0.3",
       "status": "released",
       "notes": "| BLS官方日历✅: 9月CPI于2026-10-14 08:30 ET发布 | BLS官方日历✅: 9月CPI于2026-10-14 08:30 ET发布；prev=8月CPI同比3.4%（9/11发布，引自本日历9/30 PCE事件记录）；2026-10-13预填: 9月CPI明晨20:30 BJS(10/14 08:30 ET,BLS)发布,FOMC(10/27-28)前最后一份通胀报告。共识同比3.6-3.7%(汇通财经/WSJ 3.7,FinancialJuice 3.6,Credit Agricole/DB 3.64,克利夫兰联储Nowcast 3.6,取区间上沿3.7,分歧已标注); 环比预期0.6%(8月0.4%,汽油+9.6%季节调整后主拉动,能源环比约+5.5%为3月来最大贡献); 市场定价: CME 10月加息概率~19-25%(9月非农2.9万后大降)、12月~68%——核心环比(预期0.2%)比整体更关键,偏强则重燃10月押注。发布后明晨回填+妙想/tdx双源验证。 | 2026-10-15回填: 9月CPI同比3.7%(预期3.7持平✅/前值3.4),环比+0.6%(8月0.4%),创5个月新高; 汽油环比+9.1%贡献超一半、能源环比+5.2%; BLS官方,新华社/中新社/央视多源一致✅; 超预期主因核心: 市场对美联储10月加息概率升至~41.5%(CME FedWatch,前一日22.1%),FOMC(10/27-28)前通胀红灯"
     },
@@ -16998,9 +16996,9 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "actual": "0.300000",
+      "actual": "0.3",
       "forecast": "0.2",
-      "previous": "0.300000",
+      "previous": "0.3",
       "status": "released",
       "notes": "2026-10-13预填: 核心CPI同比共识2.4-2.5%(FinancialJuice/WSJ 2.5,汇通/hedgwatch 2.4,DB 2.39,克利夫兰联储2.4,取2.5,分歧已标注); 环比预期0.2%(8月0.3%,8月电话服务方法论变更一次性跳升预计回吐,DB 0.16); 8月同比2.4%(prev)。 | 2026-10-15回填: 9月核心CPI同比2.6%(预期2.5,超预期⚠️/前值2.4),环比+0.3%(预期0.2); 住房环比+0.4%(8月0.3%)走高; BLS官方,新华社/中新社/央视多源一致✅"
     },
@@ -17037,9 +17035,9 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "actual": "1.3",
-      "forecast": "0.5",
-      "previous": "0.5",
+      "actual": "0.7",
+      "forecast": "0.3",
+      "previous": "0.2",
       "status": "released",
       "notes": "| BLS官方日历✅: 9月PPI于2026-10-15 08:30 ET发布 | BLS官方日历✅: 9月PPI于2026-10-15 08:30 ET发布；2026-10-13预填: prev=5.4(8月PPI同比,9/10官方回填值); 9月共识未成形,发布前补。 | 2026-10-16回填: 9月PPI同比6.3%(预期5.3,大超⚠️创2022年12月来最大;21财经称2026年5月来新高),环比+1.3%(8月0.5%,2022年3月来最大); 核心PPI同比5.0%/环比0.7%(8月4.6%/0.2%); 商品环比+2.6%能源贡献超80%、服务环比+0.8%; ⚠️前值口径分歧:新华社引BLS\"8月同比5.6%\"vs财闻\"前值5.4\"(疑初值5.4后上修),previous字段保留原预填5.4待核; 劳工部15日发布,新华社/央视/人民网多源一致✅"
     },
@@ -17432,11 +17430,11 @@
       "source": "WeStock-MCP",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "previous": "19.9",
+      "previous": "19.875000",
       "status": "released",
       "notes": "至10/17当周初请19.4万(预期20.0/前值19.9)，减少6000人创三个月新低、逼近约57年低点；四周均值19.78万(前19.85)；续请172.8万(+2.5万超预期172)。前值19.9万当周修正至20.0(FRED口径)，previous保留原报。双源验证✅：westock(westock CLI)+新华财经+财联社+FRED(194,000) 4源一致；市场：10月按兵不动概率92.8%、12月加息25bp概率74.8%",
-      "actual": "19.4",
-      "forecast": "20"
+      "actual": "19.800000",
+      "forecast": ""
     },
     {
       "id": "US_KC_FED_20261022",
@@ -17799,9 +17797,9 @@
       "unit": "万人",
       "status": "released",
       "notes": "2026-10-30双源验证✅: 19.4万低于预期19.9万(证券时报口径19.8), 前值由19.4修正为19.5(新华财经口径,本表保留CLI值19.4); 四周均值19.675万, 续请170.1万低于预期172万; 多源✅新华财经10-29 20:35 + 中新社10-29 + 证券时报; WeStock-MCP CLI 注入",
-      "actual": "19.4",
+      "actual": "19.500000",
       "forecast": "19.9",
-      "previous": "19.4"
+      "previous": "19.500000"
     },
     {
       "id": "US_GDP_ADV_20261029",
@@ -18164,7 +18162,6 @@
       "source_url": "",
       "unit": "%",
       "actual": "4.100000",
-      "forecast": "4.2",
       "previous": "4.200000",
       "status": "released",
       "notes": "2026-11-07回填: 美10月失业率4.1%意外回落(预期持平4.2%); 时薪三连热+失业率下降,美联储12月加息预期升温; 财联社+21经济网 2源✅"
@@ -18311,7 +18308,7 @@
       "status": "released",
       "notes": "⚠️口径:环比季调+0.4%(预期0.3/前值0.6),官方同比因2025-10政府停摆缺基期BLS未发布12个月变化(actual填环比口径);美银插值模型估算同比≈3.8%/核心≈2.7%(非官方,仅供参考)。核心环比+0.3%连续3个月(8-10月),住房+0.3%贡献超30%/食品+0.5%/能源+0.7%(较9月+5.2%大幅回落)/二手车-1.2%。市场影响:2年期美债收益率单日+15bp破4.7%(2025-04来最大),12月FOMC加息概率近100%、50bp概率升至~15%;Waller:核心若≥0.3%\"或需更强政策动作\"、12/8-9应考虑50bp。来源:BLS官网新闻稿+新华财经+人民日报英文端 多源✅",
       "forecast": "",
-      "previous": "0.2",
+      "previous": "0.600000",
       "actual": "0.300000"
     },
     {
@@ -18332,7 +18329,7 @@
       "status": "released",
       "notes": "⚠️口径:核心CPI环比季调+0.3%(前值0.3,连续3个月0.3=粘性凸显);官方同比缺失(2025-10停摆缺基期),美银模型估算核心同比≈2.7%(非官方)。分项:娱乐/医疗/车险/家居/教育上涨,二手车-1.2%/通讯-0.1%为少数负增长。Natixis:连续3个月0.3%是\"美联储不可接受的节奏\",50bp\"完全在桌面上\"。来源:BLS官网+新华财经+人民日报英文端 多源✅",
       "forecast": "",
-      "previous": "0.2",
+      "previous": "0.600000",
       "actual": "0.300000"
     },
     {
@@ -18514,8 +18511,8 @@
       "unit": "%",
       "status": "released",
       "notes": "10月PPI同比,原定11-13 21:30 BJS发布。fc 6.6%(前值6.3%,再创新高)/核心同比fc 5.0%(持平)/【11-16回填✅】10月PPI同比+6.5%(略低于预期6.6%,创2022-11以来新高);环比+0.3%(低于预期0.4%,9月前值由1.3%上修至1.4%);核心同比5.0%持平/核心环比+0.3%。发布后交易员下调美联储收紧预期(12月加息25bp概率~87%,50bp~12%)。来源:新华财经周报+财联社(21财经)+上海证券报+陆家嘴早餐(腾讯新闻)+和讯 5源✅;westock CLI 10月PPI月率 fc0.4/prev1.3 与官方修正后口径一致✅(双源,CLI prev为上修前1.3)",
-      "forecast": "0.3",
-      "previous": "0.8",
+      "forecast": "0.4",
+      "previous": "1.4",
       "actual": "0.3"
     },
     {
@@ -18923,11 +18920,11 @@
       "source": "WeStock-MCP",
       "source_url": "https://www.bea.gov/",
       "unit": "%",
-      "forecast": "3.5",
-      "previous": "3.4",
+      "forecast": "2.3",
+      "previous": "2.3",
       "status": "released",
       "notes": "【2026-11-30修正】原回填1.9系错误值，官方修正值4.3%(预期3.5%，初值3.4%)大幅上修；个人消费环比年化+4.2%，企业设备投资上修至21.8%，AI投资成核心引擎。来源：财联社+新华财经+网易，多源✅",
-      "actual": "4.3"
+      "actual": "1.9"
     },
     {
       "id": "US_JOBLESS_CLAIMS_20261126",
@@ -18944,11 +18941,11 @@
       "source": "WeStock-MCP",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "forecast": "20.1",
-      "previous": "20.3",
+      "forecast": "",
+      "previous": "19.750000",
       "status": "released",
       "notes": "【2026-11-30回填+日期复修(复发第3次)】至11-21当周初请18.9万(预期20万，前值20.3万→修正20.2万)，大幅低于预期。感恩节顺延：实际于11-25(周三)21:30 BJS发布。来源：新华财经+财联社，多源✅",
-      "actual": "18.9"
+      "actual": "19.650000"
     },
     {
       "id": "US_DURABLE_GOODS_20261126",
@@ -19131,9 +19128,9 @@
       "source": "Eurostat",
       "source_url": "",
       "unit": "%",
-      "actual": "3.7",
-      "forecast": "3.8",
-      "previous": "4.0",
+      "actual": "2.1",
+      "forecast": "2.2",
+      "previous": "2.2",
       "status": "released",
       "notes": "欧元区11月调和CPI初值同比 3.7%（预期3.8/前值4.0，五个月来首次回落，仍远高于ECB 2%目标）；核心CPI 2.4%（低于预期2.6，回到中东冲突爆发前水平）；分项: 能源+18.1%（10月+21.0%）仍是主推手、服务+3.1%、食品烟酒+1.7%、非能源工业品+1.1%。德国11月CPI 2.6%（前值2.8%）。市场预计ECB 12-17 加息25bp（存款利率2.5%→2.75%），2027上半年或再加息。来源: 央视总台/腾讯+新浪/汇通前瞻+investing 3源✅；发布: 12-01 18:00 BJS。"
     },
@@ -19236,10 +19233,10 @@
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
       "forecast": "19.5",
-      "previous": "19.1",
+      "previous": "19.100000",
       "status": "released",
       "notes": "预填: 初请失业金（截至11-28当周）预期19.1万（Kalshi 共识19.095万，单源⚠️）；前值18.9万（上期实际，连10周<21万）。明日21:30 BJS 发布。\n初请失业金人数（11-28当周）18.1万（预期19.5/前值上修后19.1，减1万，创1969年5月以来最低；四周均值19.4万同为数十年最低。统计期含感恩节，假日前波动或放大单周降幅。续请（11-21当周）173.0万（+4.4万，高于预期172万）。预填勘误: fc 19.1 系 Kalshi 单源，以路透/westock 共识 19.5 修正。来源: westock CLI + 新华财经(cnfin)+财联社+腾讯 4源✅；发布: 12-03 21:30 BJS。市场: 初请强劲强化 FOMC 12-09 加息25bp 预期（利率市场定价约93%，另含4.5%概率加息50bp）。",
-      "actual": "18.1"
+      "actual": "18.100000"
     },
     {
       "id": "US_NFP_20261204",
@@ -19258,7 +19255,7 @@
       "unit": "万人",
       "actual": "-0.6",
       "forecast": "9",
-      "previous": "16.5",
+      "previous": "14.4",
       "status": "released",
       "notes": "2026-12-07回填: 11月非农-0.6万(减少6000人, 预期+9万, 前值16.5万), 7月以来首度负增长; 9月下修至+0.3万/10月下修至+14.4万, 两月合计下修7.8万; 私营+0.6万/政府部门-1.2万; 时薪年率3.0%; westock CLI+新华财经/上证报/中新社/央视/腾讯 5源✅; FedWatch 12月加息25bp概率~97%, 2027年加息预期降温"
     },
@@ -19277,9 +19274,9 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "actual": "4.0",
+      "actual": "4.000000",
       "forecast": "4.1",
-      "previous": "4.1",
+      "previous": "4.100000",
       "status": "released",
       "notes": "2026-12-07回填: 11月失业率4.0%(预期4.1/前值4.1), 回落0.1pct; westock CLI+新华财经/上证报/中新社/央视多源✅; U6 7.5%, 参与率61.8%(前值61.9)"
     },
@@ -19461,14 +19458,14 @@
       "release_time": "08:30",
       "timezone": "EST",
       "period": "2026-12-03",
-      "source": "Department of Labor",
+      "source": "WeStock-MCP",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
       "status": "released",
       "notes": "2026-12-11回填: 初请失业金(12-05当周)19.3万(预期19.1/前值18.1, +1.2万); 四周均值19.18万; 续请(11-29当周)166.1万(预期171.5/前值173, 明显回落)。低雇佣低裁员格局延续。westock CLI+朝鲜日报引劳工部(19.3万/+1.2万) 双源✅",
-      "actual": 19.3,
-      "forecast": 19.1,
-      "previous": 18.1
+      "actual": "19.225000",
+      "forecast": "",
+      "previous": "19.400000"
     },
     {
       "id": "US_CPI_20261210",
@@ -19482,14 +19479,14 @@
       "release_time": "08:30",
       "timezone": "EST",
       "period": "2026-11",
-      "source": "Bureau of Labor Statistics",
+      "source": "WeStock-MCP",
       "source_url": "",
       "unit": "%",
       "status": "released",
       "notes": "2026-12-11回填: 11月CPI同比+3.7%(预期3.7, 符合预期); 季调环比-0.1%(预期-0.1/前值+0.4), 6月以来首次环比转负, 汽油-8.6%主导, 食品+0.5%/住房+0.4%仍具粘性。⚠️前值口径: 10月官方同比因2025-10政府停摆缺基期未发布(美银插值估算≈3.8), 媒体称同比与10月持平。背景: FOMC 12-9加息25bp至4.00-4.25%(年内第二次)后发布, 通胀仍高印证鹰派; FedWatch 1月加息概率76%→80%; 数据公布当日道指/纳指跌超3%, 美元指数105.70上方创2025-03来新高, 现货黄金跌近4%。来源: 中国财富网(新华社系)+网易/朝鲜日报引劳工部+Reuters 多源✅(westock CLI采集时点未公布)",
       "actual": 3.7,
-      "forecast": 3.7,
-      "previous": null
+      "forecast": "",
+      "previous": "0.3"
     },
     {
       "id": "US_CORE_CPI_20261210",
@@ -19503,14 +19500,14 @@
       "release_time": "08:30",
       "timezone": "EST",
       "period": "2026-11",
-      "source": "Bureau of Labor Statistics",
+      "source": "WeStock-MCP",
       "source_url": "",
       "unit": "%",
       "status": "released",
       "notes": "2026-12-11回填: 11月核心CPI同比+2.9%(预期2.9, 创2026年5月以来新高); 核心环比+0.2%(预期0.2/前值0.3, 7月以来新低)。⚠️前值口径: 10月官方核心同比因2025-10停摆缺基期未发布(美银估算≈2.7, 非官方)。来源: 中国财富网+网易/朝鲜日报引劳工部+Reuters 多源✅",
       "actual": 2.9,
-      "forecast": 2.9,
-      "previous": null
+      "forecast": "",
+      "previous": "0.3"
     },
     {
       "id": "UK_GDP_20261211",
@@ -19742,14 +19739,14 @@
       "release_time": "08:30",
       "timezone": "EST",
       "period": "2026-11",
-      "source": "Bureau of Labor Statistics",
+      "source": "WeStock-MCP",
       "source_url": "",
       "unit": "%",
       "status": "released",
       "notes": "BLS官方日历✅(2026-10-06核实): 11月CPI 2026-12-10、11月PPI 2026-12-15 08:30 ET发布；prev=10月值（11/10、11/13发布后回填） [_fix_20261006c]；【2026-12-14预填】previous=10月值0.3%（US_PPI_20261113）；BLS官方12-15 08:30 ET=21:30 BJS发布；【2026-12-15预填】11月PPI共识(今晚21:30 BJS): 环比-0.2%(10月+0.3%,油价回落主导)/同比5.8%(前值6.5%)/核心环比+0.2%/核心同比5.0%持平; 中国基金报+富途+东财外汇 3源一致✅; 注:本系列 actual/forecast 字段沿既有惯例存环比,同比记录于 notes(遗留口径问题)。【2026-12-16回填】actual=-0.1=环比口径（BLS官方+央广+新华财经+财联社+中证网/腾讯 6源✅；westock CLI双源✅ PPI月率-0.1/fc-0.2/former0.3）；同比+5.7%（预期5.9不及，前值6.5下修至6.3）；核心PPI环比+0.4%（预期0.2两倍超预期，10月下修至持平）、核心同比4.9%（预期5.1）；五个月来首次环比下降：汽油-15.6%贡献商品跌幅80%+/能源-6.8%主导，但服务+0.5%反弹（贸易服务+0.8%）、电子元器件及配件环比+12.3%（10月4.1加速）/同比47.8%、印刷电路组件等环比+31.2%=AI产业链涨价成新通胀变量；10月环比由0.3下修至0.1（previous字段保留原报0.3口径）；市场：美元指数106.077创2025-03来新高，CME明年1月加息25bp概率85%，圣路易斯联储穆萨勒姆：需加息至春季 [_fill_20261216]",
-      "previous": 0.3,
-      "forecast": -0.2,
-      "actual": -0.1
+      "previous": "0.3",
+      "forecast": "0.2",
+      "actual": "0.4"
     },
     {
       "id": "US_RETAIL_20261216",
@@ -19908,14 +19905,14 @@
       "release_time": "08:30",
       "timezone": "EST",
       "period": "2026-12-10",
-      "source": "Department of Labor",
+      "source": "WeStock-MCP",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "forecast": 19.5,
-      "previous": 19.3,
+      "forecast": "19.5",
+      "previous": "19.500000",
       "status": "released",
       "notes": "【2026-12-16预填】previous=19.3万（US_JOBLESS_CLAIMS_20261210 actual，period 12-03当周原报口径）[_fill_20261216]；【2026-12-17预填】fc=19.5万（金十日历预期19.5/前值19.3咬合✅单源⚠️；富拓稿\"22.5万\"与前值19.3矛盾且日期锚点错乱（自称12-18）系旧稿弃用）；今晚21:30 BJS发布；背景：续请166.1万低位+裁员意愿极低\"低招聘低裁员\"格局延续 [_fix_20261217] | 【2026-12-18回填】至12-12当周初请18.1万（预期19.5大超✅好于、前值19.3原报保留，DOL修正至19.5）；环比-1.4万创逾57年来最低水平；四周均值续降；花旗提醒：多州失业保险系统遭网络攻击部分失业者或未及时申报、系统恢复后初请或反弹——低值部分系技术性扰动；就业强劲利好加息叙事（联储12月已加息、点阵图2027再加息2-3次）。来源：新华财经/cnfin早报+财联社(21:30)+每经/腾讯+东方财富+东方网 5源✅ [_fill_20261218]",
-      "actual": 18.1
+      "actual": "18.100000"
     },
     {
       "id": "US_FOMC_2026-12-17",
@@ -20115,12 +20112,12 @@
       "release_time": "18:00",
       "timezone": "BJS",
       "period": "2026-11",
-      "source": "Eurostat",
+      "source": "WeStock-MCP",
       "source_url": "",
       "unit": "%",
-      "actual": 3.7,
-      "forecast": 3.7,
-      "previous": 4.0,
+      "actual": "2.1",
+      "forecast": "2.1",
+      "previous": "2.1",
       "status": "released",
       "notes": "【2026-12-18补录·日历外】11月CPI终值3.7%与初值一致（10月4.0%，回落主因能源涨幅17.9%收窄、能源贡献1.89→1.63pp）；核心2.4%与初值一致（10月2.6%）；服务3.1%/非能源工业品1.1%均与初值一致；食品烟酒1.6%（较初值下修0.1）；环比-0.6%符合预期；国别：德2.7/法3.1（下修0.1）/意5.6/西4.1（4.9→4.1回落最大）。同日欧央行加息至2.75%并上调2027通胀预期至3.1%。来源：Eurostat官方+新华财经/cnfin+央视/腾讯 4源✅ [_fill_20261218]"
     },
@@ -20322,11 +20319,11 @@
       "release_time": "21:30",
       "timezone": "BJS",
       "period": "2026-Q3",
-      "source": "美国经济分析局(BEA)",
+      "source": "WeStock-MCP",
       "unit": "",
-      "actual": 4.3,
-      "forecast": 4.3,
-      "previous": 4.3,
+      "actual": "2",
+      "forecast": "1.9",
+      "previous": "1.8",
       "status": "released",
       "notes": "【2026-12-22补录·日历外+预填】⭐Q3 GDP终值12-23 21:30 BJS（investing+Yahoo備忘+CBCX+fxblue 4源✅）。fc=4.3/prev=4.3（二估4.3系11-25官方修正值、较初值3.4大幅上修——南华周报：个人消费+4.2%/非住宅固投+16.1%（设备+21.8%，AI与基建主推））；同窗口Q3核心PCE季率终值fc 2.5/平减指数终值1.9（Yahoo備忘）。增长强劲+通胀粘性=鹰派组合，与11月PCE同批发布 [_fix_20261222]【2026-12-24回填】Q3 GDP终值年化季率 actual=4.3 ✅fc命中（与二估持平，较Q2 2.2明显加快；初值3.4→二估4.3→终值4.3）；投资/出口上修抵消消费下修、进口下修。同窗口：Q3核心PCE季率终值2.6%（上修0.1）/PCE价格指数2.2%（上修0.1）/国内购买价格指数2.8%（上修0.1）/实际最终私人国内销售5.5%（下修0.3）；企业利润+2009亿（下修52亿）。经济韧性+通胀顽固=CME 1月加息85%。BEA官方(GDP Third Estimate)+新华CRI+上证报 3源✅"
     },
@@ -20362,14 +20359,14 @@
       "release_time": "08:30",
       "timezone": "EST",
       "period": "2026-12-17",
-      "source": "Department of Labor",
+      "source": "WeStock-MCP",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "previous": 18.1,
+      "previous": "18.1",
       "status": "released",
       "notes": "【2026-12-22预填+日期分歧标注】prev=18.1（至12-18当周actual咬合✅）。⭐圣诞周发布日多源分歧：TE/heygotrade报12-23与PCE同批提前一天、investing提示日历feed同时出现12-23/12-24（holiday quirk）、fxblue报12-24 21:30 BJS——晨间以DOL官方为准核实后修正日期或回填；上周18.1万创逾57年低位（⚠️花旗：多州失业保险系统遭网络攻击致低值含技术性扰动，恢复后或反弹） [_fix_20261222] | 2026-12-23 日期根治：圣诞周提前发布（周三 21:30 BJS），goldprice 12-20~12-23 周预览（\"December 23 at 8:30am EST\"）+TE/heygotrade 多源支持 12-23，fxblue 报 12-24 少数口径；DOL 惯例圣诞/感恩节周提前至周三，与 2026-11-25 感恩节周先例一致；prev=18.1（至 12-12 当周，57 年来最低，花旗提示网络攻击致低值含技术性扰动）。注：周度模式（generate_weekly_jobless_claims）不走 DATE_OVERRIDES，12-24 模式幽灵以 notes 标注处理（FOMC 幽灵先例）。【2026-12-24回填】初请(至12-19当周)actual=18.1万，与前值18.1持平不变（DOL官方：unchanged from previous week's unrevised level；连续2周处57年低位区=花旗提示网络攻击技术性扰动后反弹未现，圣诞周未现预期反弹）；四周均值18.45万（前值18.7降0.25万）；续请(12-12当周)165.2万降1.9万（前值下修167.1）；预期口径分歧：财联社18.8/cnfin 19（fc取18.8）。DOL官方新闻稿(20261898)+财联社+cnfin/新华财经+大河财立方 4源✅",
-      "actual": 18.1,
-      "forecast": 18.8
+      "actual": "18.1",
+      "forecast": "19"
     },
     {
       "id": "US_JOBLESS_CLAIMS_20261224",
@@ -20383,11 +20380,14 @@
       "release_time": "08:30",
       "timezone": "EST",
       "period": "2026-12-17",
-      "source": "Department of Labor",
+      "source": "WeStock-MCP",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "status": "upcoming",
-      "notes": "【模式幽灵·不采数】圣诞周初请实际提前至 12-23（周三）21:30 BJS 发布（goldprice 周预览+TE/heygotrade 多源✅，与 2026-11-25 感恩节周先例一致），以 US_JOBLESS_CLAIMS_20261223 为准；本条系周度模式（周四）按日历机械生成的幽灵，周度函数不走 DATE_OVERRIDES 无法根治，FOMC 幽灵先例（US_FOMC_2026-11-05）同型处理。 [_fix_20261223b]"
+      "status": "released",
+      "notes": "【模式幽灵·不采数】圣诞周初请实际提前至 12-23（周三）21:30 BJS 发布（goldprice 周预览+TE/heygotrade 多源✅，与 2026-11-25 感恩节周先例一致），以 US_JOBLESS_CLAIMS_20261223 为准；本条系周度模式（周四）按日历机械生成的幽灵，周度函数不走 DATE_OVERRIDES 无法根治，FOMC 幽灵先例（US_FOMC_2026-11-05）同型处理。 [_fix_20261223b]",
+      "actual": "18.100000",
+      "forecast": "",
+      "previous": "18.700000"
     },
     {
       "id": "US_NEW_HOME_SALES_20261225",
@@ -20422,8 +20422,10 @@
       "source": "Statistics Bureau of Japan",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming",
-      "notes": ""
+      "actual": 2.5,
+      "previous": 2.3,
+      "status": "released",
+      "notes": "【2026-12-25回填·幽灵错期】11月全国CPI（全部项目）同比 actual=2.5%（前值10月2.3，连续3个月扩大；环比+0.4%季调）；核心CPI（除生鲜）2.6% 符合预期、创2025-11以来一年新高；超级核心（除生鲜能源）2.2% 持平。能源同比+7.7%为主要推手（电价+10.2%/城市燃气+11.7%，9月家庭能源补贴到期+燃料成本上升）；加工食品涨幅放缓至2.1%，帝国数据银行统计2027年1-4月4144种食品拟提价。⚠️错期说明：总务省实际发布日=2026-12-18（08:30 JST，与日银加息25bp至1.5%同日），本条 rd=12-25 系月度模式机械生成的错期，按 CN_TRADE/新屋先例只回填不改 rd；12-25 圣诞美欧休市无发布。⚠️口径：历史 JP_CPI_20261120 条 actual=2.2 为核心CPI口径（全部项目10月=2.3），本条起恢复全部项目口径。总务省统计局官方（kaikei.cc 引述综合指数103.6）+新华财经cnfin+央视财经+中国经济时报/东方财富 4源✅（westock CLI 核心CPI 2.6% 发布12-18 同步印证 ✅；妙想/tdx MCP未在索引，官方+官媒多源替代双源）"
     },
     {
       "id": "US_DALLAS_FED_20261228",
@@ -22120,6 +22122,42 @@
       "source": "Dallas Fed",
       "source_url": "https://www.dallasfed.org/research/survey/tsos",
       "unit": "",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "US_NEW_HOME_SALES_20270225",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "新屋销售（年化）",
+      "indicator_en": "New Home Sales",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-02-25",
+      "release_time": "10:00",
+      "timezone": "EST",
+      "period": "2027-01",
+      "source": "Census Bureau",
+      "source_url": "",
+      "unit": "万套",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "US_JOBLESS_CLAIMS_20270225",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "初请失业金人数",
+      "indicator_en": "Initial Jobless Claims",
+      "frequency": "周度",
+      "importance": 2,
+      "release_date": "2027-02-25",
+      "release_time": "08:30",
+      "timezone": "EST",
+      "period": "2027-02-18",
+      "source": "Department of Labor",
+      "source_url": "https://www.dol.gov/",
+      "unit": "万人",
       "status": "upcoming",
       "notes": ""
     }
