@@ -22161,7 +22161,8 @@
       "source": "Census Bureau",
       "source_url": "",
       "unit": "万套",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "US_JOBLESS_CLAIMS_20270225",
@@ -22178,7 +22179,8 @@
       "source": "Department of Labor",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "US_DURABLE_GOODS_20270226",
@@ -22195,7 +22197,8 @@
       "source": "Census Bureau",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "JP_INDUSTRIAL_20270226",
@@ -22212,7 +22215,8 @@
       "source": "METI",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "CN_PMI_MFG_20270228",
@@ -22229,7 +22233,8 @@
       "source": "国家统计局",
       "source_url": "https://www.stats.gov.cn/",
       "unit": "",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "CN_PMI_NONMFG_20270228",
@@ -22246,7 +22251,8 @@
       "source": "国家统计局",
       "source_url": "",
       "unit": "",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     }
   ]
 }
