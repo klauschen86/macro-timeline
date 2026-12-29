@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-28 (fixed)",
+    "generated_at": "2026-12-29 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
-    "total_events": 1162,
-    "upcoming_events": 100,
-    "released_events": 669,
+    "total_events": 1164,
+    "upcoming_events": 101,
+    "released_events": 670,
     "pending_events": 393,
     "upcoming_with_forecast": 0,
-    "historical_events": 1062,
+    "historical_events": 1063,
     "data_from": "2025-12-15",
-    "data_to": "2027-02-28",
+    "data_to": "2027-03-01",
     "by_country": {
-      "中国": 332,
+      "中国": 333,
       "英国": 108,
-      "美国": 460,
+      "美国": 461,
       "日本": 96,
       "欧元区": 153,
       "澳大利亚": 2,
@@ -20463,8 +20463,11 @@
       "source": "Dallas Fed",
       "source_url": "https://www.dallasfed.org/research/survey/tmos",
       "unit": "",
-      "status": "upcoming",
-      "notes": ""
+      "actual": -1.9,
+      "forecast": 7.5,
+      "previous": 6.8,
+      "status": "released",
+      "notes": "【2026-12-29回填】12月达拉斯联储商业活动指数（得州制造业展望调查）actual=-1.9（预期7.5大幅miss⚠️，前值6.8，自4月-2.3以来首次跌入负值区间）；分项明显好于总体：产出指数20.2（11月4.4，超长期均值9.7两倍）、产能利用率16.1（前值7.7）；投入价格指数进一步上升=通胀顽固，智通提示将引发美联储担忧。背景：同日11月批发库存+0.2%（预期0.6）/零售库存-0.1%（预期0.4）偏弱，弱增长+顽固通胀滞胀讨论升温；高盛Q4 GDP跟踪下调0.3pct至1.9%、亚特兰大联储GDPNow降至0.8%；CME 1月加息25bp押注升至83-88%。fc 7.5 系华泰宏观周报（12-27，'12月达拉斯、芝加哥联储制造业PMI预期7.5、56.0，前值6.8'）单源⚠️；发布时点金十/21财经口径12-28 23:30 BJS（日历字段22:30维持不改动）。来源：财联社/东方财富+新浪7x24+每经/腾讯快讯+智通财经+华尔街见闻 5源✅（westock CLI 不覆盖达拉斯联储系列，官方dallasfed.org未直取，5源Web多源替代双源✅） [_fill_20261229]"
     },
     {
       "id": "US_CONSUMER_CONF_20261229",
@@ -20482,7 +20485,7 @@
       "source_url": "",
       "unit": "",
       "status": "upcoming",
-      "notes": ""
+      "notes": "【模式幽灵·不采数】12月谘商会消费者信心已于12-22（周二）提前发布（US_CB_CONSUMER_CONFIDENCE_20261222 actual=92.2，圣诞周惯例提前、非月末最后周二）；本条系月度模式按'最后周二'机械生成且period=2026-11与已发布事件重叠（US_CONSUMER_CONF_20261124 actual=103.3，11月数据早已落地），无独立发布。FOMC幽灵先例（US_FOMC_2026-11-05）标注不采数 [_fill_20261229]"
     },
     {
       "id": "US_DALLAS_FED_SERVICES_20261229",
@@ -20499,8 +20502,9 @@
       "source": "Dallas Fed",
       "source_url": "https://www.dallasfed.org/research/survey/tsos",
       "unit": "",
+      "previous": -2.1,
       "status": "upcoming",
-      "notes": ""
+      "notes": "【2026-12-29预填】今晚22:30 BJS发布12月得州服务业展望调查；prev=-2.1（11月actual，11月转负=服务业展望恶化，收入指数4.5微升/10月4.4）；公开共识预期未检索到，fc留空待发布后回填 [_fill_20261229]"
     },
     {
       "id": "CN_PMI_MFG_20261231",
@@ -22249,6 +22253,42 @@
       "timezone": "BJS",
       "period": "2027-02",
       "source": "国家统计局",
+      "source_url": "",
+      "unit": "",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "CN_CAIXIN_PMI_20270301",
+      "country": "CN",
+      "country_name": "中国",
+      "indicator": "财新制造业PMI",
+      "indicator_en": "Caixin Manufacturing PMI",
+      "frequency": "月度",
+      "importance": 2,
+      "release_date": "2027-03-01",
+      "release_time": "09:45",
+      "timezone": "BJS",
+      "period": "2027-02",
+      "source": "财新/Markit",
+      "source_url": "",
+      "unit": "",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "US_ISM_MFG_20270301",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "ISM 制造业PMI",
+      "indicator_en": "ISM Manufacturing PMI",
+      "frequency": "月度",
+      "importance": 3,
+      "release_date": "2027-03-01",
+      "release_time": "10:00",
+      "timezone": "EST",
+      "period": "2027-02",
+      "source": "Institute for Supply Management",
       "source_url": "",
       "unit": "",
       "status": "upcoming",
