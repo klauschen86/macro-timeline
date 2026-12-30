@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-29 (fixed)",
+    "generated_at": "2026-12-30 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
     "total_events": 1164,
-    "upcoming_events": 101,
+    "upcoming_events": 99,
     "released_events": 670,
-    "pending_events": 393,
+    "pending_events": 395,
     "upcoming_with_forecast": 0,
-    "historical_events": 1063,
+    "historical_events": 1065,
     "data_from": "2025-12-15",
     "data_to": "2027-03-01",
     "by_country": {
@@ -20484,7 +20484,7 @@
       "source": "Conference Board",
       "source_url": "",
       "unit": "",
-      "status": "upcoming",
+      "status": "pending",
       "notes": "【模式幽灵·不采数】12月谘商会消费者信心已于12-22（周二）提前发布（US_CB_CONSUMER_CONFIDENCE_20261222 actual=92.2，圣诞周惯例提前、非月末最后周二）；本条系月度模式按'最后周二'机械生成且period=2026-11与已发布事件重叠（US_CONSUMER_CONF_20261124 actual=103.3，11月数据早已落地），无独立发布。FOMC幽灵先例（US_FOMC_2026-11-05）标注不采数 [_fill_20261229]"
     },
     {
@@ -20503,7 +20503,7 @@
       "source_url": "https://www.dallasfed.org/research/survey/tsos",
       "unit": "",
       "previous": -2.1,
-      "status": "upcoming",
+      "status": "pending",
       "notes": "【2026-12-29预填】今晚22:30 BJS发布12月得州服务业展望调查；prev=-2.1（11月actual，11月转负=服务业展望恶化，收入指数4.5微升/10月4.4）；公开共识预期未检索到，fc留空待发布后回填 [_fill_20261229]"
     },
     {
