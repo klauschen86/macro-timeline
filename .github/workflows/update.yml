@@ -31,12 +31,8 @@ jobs:
 
       - name: 第2步-在线抓取实际数据
         run: |
-          echo "=== 中国数据 ==="
-          python scripts/collect_china.py 2>&1 || echo "[china] 抓取失败，日历已更新"
-          echo ""
-          echo "=== 国际数据 ==="
-          python scripts/collect_intl.py 2>&1 || echo "[intl] 抓取失败，日历已更新"
-          echo ""
+          echo "⚠️ 2026-12-31: collect_china.py/collect_intl.py 旧采集脚本已停用（含错期污染数据源，曾4次覆盖人工回填的GDP/PPI/EU CPI等锚点值）。"
+          echo "实际数据采集已由智能数据更新任务v2.1（westock CLI/MCP+双源交叉验证）接管，cron 仅保留日历推算与状态老化合并。"
           echo "=== 重新合并(保留不覆盖) ==="
           python scripts/run_daily.py 2>&1 || echo "[merge] 日历推算完成"
 
