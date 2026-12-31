@@ -22317,7 +22317,8 @@
       "source": "财新/S&P Global",
       "source_url": "",
       "unit": "",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "US_ISM_SERVICES_20270303",
@@ -22334,7 +22335,8 @@
       "source": "Institute for Supply Management",
       "source_url": "",
       "unit": "",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     },
     {
       "id": "US_ADP_20270303",
@@ -22351,7 +22353,8 @@
       "source": "ADP",
       "source_url": "https://adpemploymentreport.com/",
       "unit": "万",
-      "status": "upcoming"
+      "status": "upcoming",
+      "notes": ""
     }
   ]
 }
