@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-31 (fixed)",
+    "generated_at": "2027-01-01 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
-    "total_events": 1167,
-    "upcoming_events": 102,
-    "released_events": 674,
+    "total_events": 1168,
+    "upcoming_events": 99,
+    "released_events": 675,
     "pending_events": 394,
-    "upcoming_with_forecast": 1,
-    "historical_events": 1065,
+    "upcoming_with_forecast": 0,
+    "historical_events": 1069,
     "data_from": "2025-12-15",
-    "data_to": "2027-03-03",
+    "data_to": "2027-03-04",
     "by_country": {
       "中国": 334,
       "英国": 108,
-      "美国": 463,
+      "美国": 464,
       "日本": 96,
       "欧元区": 153,
       "澳大利亚": 2,
@@ -20583,8 +20583,11 @@
       "source": "Department of Labor",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
-      "status": "upcoming",
-      "notes": ""
+      "status": "released",
+      "notes": "实际18.8万低于预期19万；前值18.1万（媒体修正为18.2万）；4周均值18.63万；续请163.7万(12-19当周)为2023年来最低；多州失业保险系统遭网络攻击致数据扰动。双源验证: westock CLI + 中央社/新浪格隆汇 ✅",
+      "actual": 18.8,
+      "forecast": 19,
+      "previous": 18.1
     },
     {
       "id": "CN_CAIXIN_PMI_20270101",
@@ -22353,6 +22356,24 @@
       "source": "ADP",
       "source_url": "https://adpemploymentreport.com/",
       "unit": "万",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "US_JOBLESS_CLAIMS_20270304",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "初请失业金人数",
+      "indicator_en": "Initial Jobless Claims",
+      "frequency": "周度",
+      "importance": 2,
+      "release_date": "2027-03-04",
+      "release_time": "08:30",
+      "timezone": "EST",
+      "period": "2027-02-25",
+      "source": "Department of Labor",
+      "source_url": "https://www.dol.gov/",
+      "unit": "万人",
       "status": "upcoming",
       "notes": ""
     }
