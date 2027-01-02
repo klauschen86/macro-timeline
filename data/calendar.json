@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2027-01-01 (fixed)",
+    "generated_at": "2027-01-02 (fixed)",
     "generated_by": "run_daily.py",
     "timezone": "BJS (UTC+8)",
-    "total_events": 1168,
-    "upcoming_events": 99,
+    "total_events": 1170,
+    "upcoming_events": 97,
     "released_events": 675,
-    "pending_events": 394,
+    "pending_events": 398,
     "upcoming_with_forecast": 0,
-    "historical_events": 1069,
+    "historical_events": 1073,
     "data_from": "2025-12-15",
-    "data_to": "2027-03-04",
+    "data_to": "2027-03-05",
     "by_country": {
       "中国": 334,
       "英国": 108,
-      "美国": 464,
+      "美国": 466,
       "日本": 96,
       "欧元区": 153,
       "澳大利亚": 2,
@@ -20604,7 +20604,7 @@
       "source": "财新/Markit",
       "source_url": "",
       "unit": "",
-      "status": "upcoming",
+      "status": "pending",
       "notes": ""
     },
     {
@@ -20622,7 +20622,7 @@
       "source": "Institute for Supply Management",
       "source_url": "",
       "unit": "",
-      "status": "upcoming",
+      "status": "pending",
       "notes": ""
     },
     {
@@ -20640,7 +20640,7 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "万人",
-      "status": "upcoming",
+      "status": "pending",
       "notes": ""
     },
     {
@@ -20658,7 +20658,7 @@
       "source": "Bureau of Labor Statistics",
       "source_url": "",
       "unit": "%",
-      "status": "upcoming",
+      "status": "pending",
       "notes": ""
     },
     {
@@ -22374,6 +22374,42 @@
       "source": "Department of Labor",
       "source_url": "https://www.dol.gov/",
       "unit": "万人",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "US_NFP_20270305",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "非农就业人数",
+      "indicator_en": "Non-Farm Payrolls",
+      "frequency": "月度",
+      "importance": 3,
+      "release_date": "2027-03-05",
+      "release_time": "08:30",
+      "timezone": "EST",
+      "period": "2027-02",
+      "source": "Bureau of Labor Statistics",
+      "source_url": "",
+      "unit": "万人",
+      "status": "upcoming",
+      "notes": ""
+    },
+    {
+      "id": "US_UNEMPLOYMENT_20270305",
+      "country": "US",
+      "country_name": "美国",
+      "indicator": "失业率",
+      "indicator_en": "Unemployment Rate",
+      "frequency": "月度",
+      "importance": 3,
+      "release_date": "2027-03-05",
+      "release_time": "08:30",
+      "timezone": "EST",
+      "period": "2027-02",
+      "source": "Bureau of Labor Statistics",
+      "source_url": "",
+      "unit": "%",
       "status": "upcoming",
       "notes": ""
     }
